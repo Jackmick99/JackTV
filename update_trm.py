@@ -21,6 +21,7 @@ CHANNELS = [
          anchor="24h (RTVE Play)", after=True, tvg_id="24h.es",
          logo="https://i.ibb.co/BT3m5hj/24h.png"),
     dict(name="Sky TG24 (Youtube)", channel_id="UCz6E3lF72mb6uoJ-mOlNo2A",
+         live_url="https://www.youtube.com/@skytg24/live",
          fallback="DBkiOifHkVE", output="skytg24.m3u8",
          title_pattern=r"\b(?:tutte le news di sky\s*tg24|sky\s*tg24\s*(?:in diretta|live|h24)|diretta(?: di)? sky\s*tg24)\b",
          anchor="Sky TG24", after=True, tvg_id="SkyTG24.it",
@@ -81,7 +82,7 @@ def extract(cookie, channel):
             return None
         return hls_url(info)
 
-    for url in (root + "/live", fallback):
+    for url in (channel.get("live_url", root + "/live"), fallback):
         stream = probe(url)
         if stream:
             return stream
