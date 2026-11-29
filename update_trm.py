@@ -20,6 +20,11 @@ CHANNELS = [
          title_pattern=r"\b(?:canal\s*24\s*(?:h(?:oras?)?)?|24\s*horas|24\s*h)\b",
          anchor="24h (RTVE Play)", after=True, tvg_id="24h.es",
          logo="https://i.ibb.co/BT3m5hj/24h.png"),
+    dict(name="Sky tg24 (Youtube)", channel_id="UCz6E3lF72mb6uoJ-mOlNo2A",
+         fallback="DBkiOifHkVE", output="skytg24.m3u8",
+         title_pattern=r"\b(?:tutte le news di sky\s*tg24|sky\s*tg24\s*(?:in diretta|live|h24)|diretta(?: di)? sky\s*tg24)\b",
+         anchor="Sky TG24", after=True, tvg_id="SkyTG24.it",
+         logo="https://i.ibb.co/fv0Ppfh/Senza-titolo-3.png"),
 ]
 
 def normalized(text):
