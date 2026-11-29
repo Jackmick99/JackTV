@@ -20,9 +20,14 @@ CHANNELS = [
          title_pattern=r"\b(?:canal\s*24\s*(?:h(?:oras?)?)?|24\s*horas|24\s*h)\b",
          anchor="24h (RTVE Play)", after=True, tvg_id="24h.es",
          logo="https://i.ibb.co/BT3m5hj/24h.png"),
-    dict(name="Vatican Media (Youtube)", channel_id="UCkwbN2a1L1H6P9rcA7FhAqg",
+    dict(name="Vatican Media IT (Youtube)", channel_id="UCkwbN2a1L1H6P9rcA7FhAqg",
          live_url="https://www.youtube.com/VaticanNewsIT/live",
          output="vatican.m3u8", title_pattern=r"\bvatican media live\b",
+         anchor="Vatican Media Europa (Tvheadend Veneto)", preferred_anchor="Vatican Media EN (Youtube)", after=False, tvg_id="",
+         logo="https://i.ibb.co/4ZkgwZY/vatican.png"),
+    dict(name="Vatican Media EN (Youtube)", channel_id="UCxIsefyl9g9A5SGWA4FvGIA",
+         live_url="https://www.youtube.com/@VaticanNewsEN/live",
+         output="vatican_en.m3u8", title_pattern=r"\bvatican media live\b",
          anchor="Vatican Media Europa (Tvheadend Veneto)", after=False, tvg_id="",
          logo="https://i.ibb.co/4ZkgwZY/vatican.png"),
 ]
@@ -140,7 +145,10 @@ def update_jacktv(channel, stream):
         anchor = channel.get("anchor")
         if not anchor:
             raise ValueError("Canale esistente non trovato")
-        index = find_channel(lines, anchor)
+        preferred = channel.get("preferred_anchor")
+        index = find_channel(lines, preferred) if preferred else None
+        if index is None:
+            index = find_channel(lines, anchor)
         if index is None:
             raise ValueError("Posizione di inserimento non trovata")
         if channel["after"]:
