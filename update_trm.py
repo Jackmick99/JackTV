@@ -42,8 +42,31 @@ def run_ytdlp(cookie, args, url):
             ["yt-dlp", "--no-warnings", "--cookies", str(cookie), *args, url],
             capture_output=True, text=True, timeout=100,
         )
-        return p.stdout if p.returncode == 0 else None
-    except (OSError, subprocess.TimeoutExpired):
+        if p.returncode == 0:
+            return p.stdout
+        # Classify stderr without printing raw messages, cookies or signed URLs.
+        err = p.stderr.lower()
+        reasons = [
+            (r"not made this video available in your country|geo.?restrict|not available in your country", "restrizione geografica"),
+            (r"429|too many requests|rate.limit|try again later", "possibile limitazione temporanea delle richieste"),
+            (r"sign in to confirm.*not a bot|confirm you.re not a bot|captcha", "verifica anti-bot richiesta da YouTube"),
+            (r"cookies.*(?:expired|invalid|no longer valid)|sign in|login required|authentication", "autenticazione/cookie da verificare"),
+            (r"403|forbidden", "HTTP 403: accesso negato"),
+            (r"404|not found|does not exist", "risorsa non trovata"),
+            (r"not currently live|no live|live stream.*offline|live event.*begin", "diretta non attiva"),
+            (r"requested format is not available|no video formats", "formati video non disponibili"),
+            (r"javascript|challenge solving|signature extraction|nsig", "problema di estrazione JavaScript"),
+            (r"video unavailable|unplayable|private video|members.only", "video non disponibile o con accesso limitato"),
+            (r"timed out|connection|network|unable to download", "errore di rete o connessione"),
+        ]
+        reason = next((label for pattern, label in reasons if re.search(pattern, err)), "errore yt-dlp non classificato")
+        print(f"  DIAGNOSTICA: {reason} (exit code {p.returncode})")
+        return None
+    except subprocess.TimeoutExpired:
+        print("  DIAGNOSTICA: timeout yt-dlp (100 secondi)")
+        return None
+    except OSError as exc:
+        print(f"  DIAGNOSTICA: impossibile avviare yt-dlp ({type(exc).__name__})")
         return None
 
 def hls_url(info):
@@ -69,23 +92,40 @@ def extract(cookie, channel):
         if url in seen:
             return None
         seen.add(url)
+        print("  DIAGNOSTICA: verifica sorgente " + ("video" if "/watch?" in url else "live del canale"))
         raw = run_ytdlp(cookie, ["--no-playlist", "--dump-single-json", "--skip-download"], url)
         if not raw:
             return None
         try:
             info = json.loads(raw)
         except (ValueError, TypeError):
+            print("  DIAGNOSTICA: risposta JSON non valida")
+            return None
+        if not isinstance(info, dict):
+            print("  DIAGNOSTICA: metadati inattesi")
             return None
         if info.get("channel_id") != channel["channel_id"]:
+            actual = str(info.get("channel_id") or "")
+            actual = actual if re.fullmatch(r"UC[A-Za-z0-9_-]{22}", actual) else "non disponibile"
+            print(f'  DIAGNOSTICA: ID canale diverso: atteso {channel["channel_id"]}, ricevuto {actual}')
             return None
         if info.get("live_status") != "is_live" and info.get("is_live") is not True:
+            status = info.get("live_status")
+            status = status if status in ("not_live", "was_live", "is_upcoming", "post_live") else "non disponibile"
+            print(f"  DIAGNOSTICA: sorgente non in diretta ({status})")
             return None
         # The supplied video is a known source; any new video must match the station.
         if (not fallback_id or info.get("id") != fallback_id) and not re.search(
             channel["title_pattern"], normalized(info.get("title") or "")
         ):
+            print("  DIAGNOSTICA: titolo della diretta non corrispondente al filtro previsto")
             return None
-        return hls_url(info)
+        stream = hls_url(info)
+        if not stream:
+            formats = info.get("formats") or []
+            hls_count = sum(f.get("protocol") in ("m3u8", "m3u8_native") for f in formats)
+            print(f"  DIAGNOSTICA: nessun HLS audio+video compatibile; formati totali={len(formats)}, HLS={hls_count}")
+        return stream
 
     for url in (channel.get("live_url", root + "/live"), fallback):
         if not url:
@@ -94,6 +134,7 @@ def extract(cookie, channel):
         if stream:
             return stream
     # Some channels (especially RTVE) have multiple simultaneous live events.
+    print("  DIAGNOSTICA: ricerca altre dirette del canale")
     raw = run_ytdlp(cookie, ["--flat-playlist", "--playlist-end", "15",
                              "--dump-single-json", "--skip-download"], root + "/streams")
     if raw:
@@ -101,6 +142,7 @@ def extract(cookie, channel):
             entries = json.loads(raw).get("entries") or []
         except (ValueError, TypeError):
             entries = []
+        print(f"  DIAGNOSTICA: {len(entries)} voci nella lista streams")
         for entry in entries:
             if not isinstance(entry, dict):
                 continue
@@ -176,6 +218,7 @@ def main():
         cookie.write_text(cookies, encoding="utf-8")
         cookie.chmod(0o600)
         for channel in CHANNELS:
+            print(f'--- {channel["name"]} ---', flush=True)
             try:
                 stream = extract(cookie, channel)
                 if not stream:
