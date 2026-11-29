@@ -20,12 +20,11 @@ CHANNELS = [
          title_pattern=r"\b(?:canal\s*24\s*(?:h(?:oras?)?)?|24\s*horas|24\s*h)\b",
          anchor="24h (RTVE Play)", after=True, tvg_id="24h.es",
          logo="https://i.ibb.co/BT3m5hj/24h.png"),
-    dict(name="Sky TG24 (Youtube)", channel_id="UCz6E3lF72mb6uoJ-mOlNo2A",
-         live_url="https://www.youtube.com/@skytg24/live",
-         fallback="DBkiOifHkVE", output="skytg24.m3u8",
-         title_pattern=r"\b(?:tutte le news di sky\s*tg24|sky\s*tg24\s*(?:in diretta|live|h24)|diretta(?: di)? sky\s*tg24)\b",
-         anchor="Sky TG24", after=True, tvg_id="SkyTG24.it",
-         logo="https://i.ibb.co/fv0Ppfh/Senza-titolo-3.png"),
+    dict(name="Vatican Media (Youtube)", channel_id="UCkwbN2a1L1H6P9rcA7FhAqg",
+         live_url="https://www.youtube.com/VaticanNewsIT/live",
+         output="vatican.m3u8", title_pattern=r"\bvatican media live\b",
+         anchor="Vatican Media Europa (Tvheadend Veneto)", after=False, tvg_id="",
+         logo="https://i.ibb.co/4ZkgwZY/vatican.png"),
 ]
 
 def normalized(text):
@@ -57,7 +56,8 @@ def hls_url(info):
 
 def extract(cookie, channel):
     root = "https://www.youtube.com/channel/" + channel["channel_id"]
-    fallback = "https://www.youtube.com/watch?v=" + channel["fallback"]
+    fallback_id = channel.get("fallback")
+    fallback = "https://www.youtube.com/watch?v=" + fallback_id if fallback_id else None
     seen = set()
 
     def probe(url):
@@ -76,13 +76,15 @@ def extract(cookie, channel):
         if info.get("live_status") != "is_live" and info.get("is_live") is not True:
             return None
         # The supplied video is a known source; any new video must match the station.
-        if info.get("id") != channel["fallback"] and not re.search(
+        if (not fallback_id or info.get("id") != fallback_id) and not re.search(
             channel["title_pattern"], normalized(info.get("title") or "")
         ):
             return None
         return hls_url(info)
 
     for url in (channel.get("live_url", root + "/live"), fallback):
+        if not url:
+            continue
         stream = probe(url)
         if stream:
             return stream
