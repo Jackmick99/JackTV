@@ -14,7 +14,7 @@ CHANNELS = [
          fallback="ErraEILevPE", output="laseptima.m3u8",
          title_pattern=r"\b(?:la septima|la sep7ima)\b",
          anchor="RTVE Play 1", after=False, tvg_id="",
-         logo="https://www.reasonwhy.es/media/library/la-septima-logo-rojo.jpg"),
+         logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/La-septima.png"),
     dict(name="24h (Youtube)", channel_id="UC7QZIf0dta-XPXsp9Hv4dTw",
          fallback="b4tE5aKhtlg", output="24h.m3u8",
          title_pattern=r"\b(?:canal\s*24\s*(?:h(?:oras?)?)?|24\s*horas|24\s*h)\b",
