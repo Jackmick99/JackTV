@@ -35,7 +35,7 @@ CHANNELS = [
          fallback="smcQvzsh5Qo", output="topcalcio24.m3u8",
          title_pattern=r"\btop\s*calcio\s*24\b",
          anchor="SI Solocalcio (Tvheadend Veneto)", after=True, tvg_id="",
-         logo="https://sportitaliadd.akamaized.net/video_0/Telelombardia/logo/3_logo_CANALE%20TOP%20CALCIO.png"),
+         logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Top-calcio-24.png"),
 ]
 
 def normalized(text):
