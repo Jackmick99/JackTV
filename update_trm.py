@@ -30,6 +30,12 @@ CHANNELS = [
          output="vatican_en.m3u8", title_pattern=r"\bvatican media live\b",
          anchor="Vatican Media Europa (Tvheadend Veneto)", after=False, tvg_id="",
          logo="https://i.ibb.co/4ZkgwZY/vatican.png"),
+    dict(name="Top Calcio 24 (Youtube)", channel_id="UC3yM6JHZSBlU8crXIDHK-kQ",
+         live_url="https://www.youtube.com/@QsvsTopCalcio24/live",
+         fallback="smcQvzsh5Qo", output="topcalcio24.m3u8",
+         title_pattern=r"\btop\s*calcio\s*24\b",
+         anchor="SI Solocalcio (Tvheadend Veneto)", after=True, tvg_id="",
+         logo="https://sportitaliadd.akamaized.net/video_0/Telelombardia/logo/3_logo_CANALE%20TOP%20CALCIO.png"),
 ]
 
 def normalized(text):
