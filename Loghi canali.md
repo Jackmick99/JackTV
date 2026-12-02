@@ -97,6 +97,7 @@
 | Itv 4 | <img src="https://i.postimg.cc/L6z8w5ST/ITV-4.png" width="50"> |
 | J Sports | <img src="https://i.ibb.co/d48Fmkbv/J-Sports.png" width="50"> |
 | L'unione Tv | <img src="https://i.ibb.co/cK3b6bYk/l-unione-tv.png" width="50"> |
+| La Septima | <img src="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/La-septima.png" width="50"> |
 | La Sexta | <img src="https://i.postimg.cc/Ls7cwbM5/La-Sexta.png" width="50"> |
 | La1 | <img src="https://i.ibb.co/2S4yCNv/la1.png" width="50"> |
 | La7 | <img src="https://i.ibb.co/nmRntCm/la7.png" width="50"> |
