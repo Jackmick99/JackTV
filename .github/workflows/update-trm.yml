@@ -30,6 +30,7 @@ jobs:
         with:
           deno-version: v2.x
 
+      # Keep the last tested extractor versions for the expanded channel list.
       - name: Install yt-dlp
         run: |
           python -m pip install "yt-dlp[default]==2026.11.23" "yt-dlp-ejs==0.8.0"
