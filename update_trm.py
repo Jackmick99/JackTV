@@ -70,15 +70,62 @@ def normalized(text):
     return "".join(c for c in unicodedata.normalize("NFKD", text.lower())
                    if not unicodedata.combining(c))
 
+def safe_ytdlp_details(stderr, cookie):
+    """Report bounded, redacted error lines; never log stdout or cookie contents."""
+    if not stderr:
+        return
+    if isinstance(stderr, bytes):
+        stderr = stderr.decode("utf-8", errors="replace")
+    # Remove ANSI escape sequences and redact the actual cookie values first.
+    stderr = re.sub(r"\x1b\[[0-?]*[ -/]*[@-~]", "", stderr)
+    try:
+        secret_text = Path(cookie).read_text(encoding="utf-8")
+    except (OSError, UnicodeError):
+        print("  DETTAGLIO yt-dlp: omesso (impossibile verificare i segreti)", flush=True)
+        return
+    secrets = set()
+    for line in secret_text.splitlines():
+        if line.startswith("#") and not line.startswith("#HttpOnly_"):
+            continue
+        fields = line.split("\t")
+        if len(fields) >= 7 and fields[6]:
+            secrets.add(fields[6])
+    for value in sorted(secrets, key=len, reverse=True):
+        if len(value) >= 4:
+            stderr = stderr.replace(value, "[OSCURATO]")
+        else:
+            stderr = re.sub(r"(?<!\w)" + re.escape(value) + r"(?!\w)", "[OSCURATO]", stderr)
+    lines = [line.strip() for line in stderr.splitlines() if line.strip()]
+    selected = [line for line in lines if re.search(r"\b(?:ERROR|WARNING)\s*:", line, re.I)]
+    if not selected:
+        # Unstructured output could contain arbitrary private data.
+        print("  DETTAGLIO yt-dlp: nessun messaggio ERROR/WARNING strutturato", flush=True)
+        return
+    for line in selected[-5:]:
+        # Omit credential-bearing lines, even if they are otherwise diagnostic.
+        if re.search(r"\b(?:set-cookie|authorization|proxy-authorization|bearer|password|credential|visitor[_ -]?data|po[_ -]?token|access[_ -]?token|refresh[_ -]?token|session[_ -]?id|api[_ -]?key)\b", line, re.I):
+            print("  DETTAGLIO yt-dlp: riga sensibile omessa", flush=True)
+            continue
+        line = re.sub(r"(?i)(?:https?|socks[45]h?|ftp)://[^\s<>\"']+", "[URL OSCURATO]", line)
+        line = re.sub(r"(?i)\b(?:[\w.-]+\.)?(?:googlevideo\.com|youtube\.com|youtu\.be)/[^\s<>\"']+", "[URL OSCURATO]", line)
+        line = re.sub(r"(?i)(?:[?&]|%3f|%26)[^\s<>\"']+", "[QUERY OSCURATA]", line)
+        line = re.sub(r"(?i)\b(?:sig(?:nature)?|lsig|token|key|cookie|secret|sapisid|sid|hsid|ssid|sap[i]?sidhash|auth)\s*[:=]\s*[^\s,;]+", "[DATO OSCURATO]", line)
+        line = re.sub(r"[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}", "[EMAIL OSCURATA]", line)
+        line = re.sub(r"[A-Za-z0-9_+/=%.-]{32,}", "[VALORE OSCURATO]", line)
+        line = line.replace(str(cookie), "[FILE COOKIE]")
+        line = "".join(c for c in line if c.isprintable())
+        # Prefix prevents any stderr content from becoming a workflow command.
+        print("  DETTAGLIO yt-dlp: " + line[:500], flush=True)
+
 def run_ytdlp(cookie, args, url):
     try:
         p = subprocess.run(
-            ["yt-dlp", "--no-warnings", "--cookies", str(cookie), *args, url],
+            ["yt-dlp", "--cookies", str(cookie), *args, url],
             capture_output=True, text=True, timeout=100,
         )
         if p.returncode == 0:
             return p.stdout
-        # Classify stderr without printing raw messages, cookies or signed URLs.
+        # Classify stderr and print only bounded, redacted diagnostic details.
         err = p.stderr.lower()
         reasons = [
             (r"not made this video available in your country|geo.?restrict|not available in your country", "restrizione geografica"),
@@ -94,10 +141,12 @@ def run_ytdlp(cookie, args, url):
             (r"timed out|connection|network|unable to download", "errore di rete o connessione"),
         ]
         reason = next((label for pattern, label in reasons if re.search(pattern, err)), "errore yt-dlp non classificato")
-        print(f"  DIAGNOSTICA: {reason} (exit code {p.returncode})")
+        print(f"  DIAGNOSTICA: {reason} (exit code {p.returncode})", flush=True)
+        safe_ytdlp_details(p.stderr, cookie)
         return None
-    except subprocess.TimeoutExpired:
-        print("  DIAGNOSTICA: timeout yt-dlp (100 secondi)")
+    except subprocess.TimeoutExpired as exc:
+        print("  DIAGNOSTICA: timeout yt-dlp (100 secondi)", flush=True)
+        safe_ytdlp_details(exc.stderr, cookie)
         return None
     except OSError as exc:
         print(f"  DIAGNOSTICA: impossibile avviare yt-dlp ({type(exc).__name__})")
@@ -126,7 +175,7 @@ def extract(cookie, channel):
         if url in seen:
             return None
         seen.add(url)
-        print("  DIAGNOSTICA: verifica sorgente " + ("video" if "/watch?" in url else "live del canale"))
+        print("  DIAGNOSTICA: verifica sorgente " + ("video" if "/watch?" in url else "live del canale"), flush=True)
         raw = run_ytdlp(cookie, ["--no-playlist", "--dump-single-json", "--skip-download"], url)
         if not raw:
             return None
@@ -168,7 +217,7 @@ def extract(cookie, channel):
         if stream:
             return stream
     # Some channels (especially RTVE) have multiple simultaneous live events.
-    print("  DIAGNOSTICA: ricerca altre dirette del canale")
+    print("  DIAGNOSTICA: ricerca altre dirette del canale", flush=True)
     raw = run_ytdlp(cookie, ["--flat-playlist", "--playlist-end", "15",
                              "--dump-single-json", "--skip-download"], root + "/streams")
     if raw:
