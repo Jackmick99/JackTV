@@ -7,7 +7,11 @@ on:
     paths:
       - ".github/workflows/update-trm.yml"
   schedule:
-    - cron: "17 * * * *"
+    - cron: "2,17,32,47 * * * *"
+
+concurrency:
+  group: jacktv-playlist-refresh
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -15,15 +19,33 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.x"
+
+      - name: Test synchronization helpers
+        run: |
+          python -m py_compile update_trm.py
+          python - <<'PY'
+          from update_trm import manifest_expiry, playlist_stream
+          url = "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/2000000000/file.m3u8"
+          assert manifest_expiry(url) == 2000000000
+          assert manifest_expiry(url.replace("manifest.googlevideo.com", "example.com")) == 0
+          assert manifest_expiry(url.replace("/expire/2000000000", "")) == 0
+          assert playlist_stream("#EXTM3U\n#EXTINF:-1,Test\n#EXTVLCOPT:http-user-agent=test\n" + url, "Test") == url
+          assert playlist_stream("#EXTM3U\n#EXTINF:-1,Other\n" + url, "Test") is None
+          print("Synchronization helper tests passed")
+          PY
 
       - name: Setup Deno
         uses: denoland/setup-deno@v2
@@ -52,5 +74,10 @@ jobs:
             echo "Nessuna modifica da salvare."
           else
             git commit -m "Update TRM H24 stream"
-            git push
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then exit 0; fi
+              git pull --rebase origin main || exit 1
+              sleep 3
+            done
+            exit 1
           fi
