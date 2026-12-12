@@ -1,13 +1,11 @@
 {
-  "checked_at": "2026-12-12T10:12:03.548463+00:00",
+  "checked_at": "2026-12-12T10:16:54.505990+00:00",
   "accepted": true,
   "channels": 228,
-  "fresh": 212,
+  "fresh": 213,
   "previous": 0,
-  "missing": 16,
-  "unknown_playlist_ids": [
-    "Italiana.it"
-  ],
+  "missing": 15,
+  "unknown_playlist_ids": [],
   "source_errors": {},
   "coverage": [
     {
@@ -433,20 +431,19 @@
       ]
     },
     {
-      "id": "RaiScuola.it",
-      "name": "Rai Scuola",
-      "status": "missing",
-      "programmes": 0,
-      "until": null,
-      "source_used": null,
+      "id": "Italiana.it",
+      "name": "Italiana",
+      "status": "fresh",
+      "programmes": 48,
+      "until": "20261213052500 +0000",
+      "source_used": {
+        "source_url": "https://tvit.leicaflorianrobert.dev/epg/list.xml",
+        "source_id": "italiana"
+      },
       "sources_attempted": [
         {
-          "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
-          "source_id": "RaiScuola.it"
-        },
-        {
-          "source_url": "https://epg.zappr.stream/it/dtt/national.json",
-          "source_id": "rai-scuola"
+          "source_url": "https://tvit.leicaflorianrobert.dev/epg/list.xml",
+          "source_id": "italiana"
         }
       ]
     },
