@@ -1057,13 +1057,13 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/a1a190833c6d5a5f914a298ef7
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/XJbBF4nt/Italia-136.png",Italia 136 (France 24) (Tvheadend Sardegna)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/252c3602bee6fe91cd88d00121fea903?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="TV2000.it" tvg-logo="https://i.ibb.co/bBZ1xNx/2000.png",TV2000
+#EXTINF:-1 tvg-id="TV2000.it" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/TV2000.png",TV2000
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
-#EXTINF:-1 tvg-id="TV2000.it" tvg-logo="https://i.ibb.co/bBZ1xNx/2000.png",TV2000 (Tvheadend Veneto)
+#EXTINF:-1 tvg-id="TV2000.it" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/TV2000.png",TV2000 (Tvheadend Veneto)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-veneto1.zappr.stream/stream/channel/7873538124a4a4e695ce8cac322a5056?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="TV2000.it" tvg-logo="https://i.ibb.co/bBZ1xNx/2000.png",TV2000 (Tvheadend Sardegna)
+#EXTINF:-1 tvg-id="TV2000.it" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/TV2000.png",TV2000 (Tvheadend Sardegna)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/797d2ed899d65ee48d72663ac88bccbf?profile=webtv-vp8-vorbis-webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/4ZkgwZY/vatican.png",Vatican Media IT (Youtube)

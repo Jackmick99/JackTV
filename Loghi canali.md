@@ -214,6 +214,7 @@
 | TV SLO 1 | <img src="https://i.ibb.co/Q3g96K52/TV-SLO-1.png" width="50"> |
 | TV SLO 2 | <img src="https://i.ibb.co/JRJqbPDZ/TV-SLO-2.png" width="50"> |
 | Tv Yes | <img src="https://i.ibb.co/5G2QFp1/tv-yes.png" width="50"> |
+| TV2000 | <img src="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/TV2000.png" width="50"> |
 | Tv3 | <img src="https://i.postimg.cc/zX064h1N/TV3.png" width="50"> |
 | Tv3 Cat | <img src="https://i.postimg.cc/rytpV8wN/TV3-Cat.png" width="50"> |
 | Tv5Monde | <img src="https://i.postimg.cc/G3TShxN6/tv5monde.png" width="50"> |
