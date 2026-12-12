@@ -606,6 +606,15 @@ https://streamcdnm9-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay5/hls/play
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play 6
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdnm9-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay6/hls/playlist_mo.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play Sport 1
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay4/hls/playlist_mo.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play Sport 2
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay5/hls/playlist_mo.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play Sport 3
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay6/hls/playlist_mo.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/DD0HcTV/Senza-titolo-3.png",Rai News Extra 1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdng7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainewsextra1/hls/playlist_mo.m3u8
