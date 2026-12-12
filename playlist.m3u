@@ -484,13 +484,13 @@ https://viamotionhsi.netplus.ch/live/eds/raigulp/browser-HLS8/raigulp.m3u8
 #EXTINF:-1 tvg-id="RaiGulp.it" tvg-logo="https://i.ibb.co/rkpnGB2/Senza-titolo-3.png",Rai Gulp (mpd/VPN CH)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://viamotionhsi.netplus.ch/live/eds/raigulp/browser-dash/raigulp.mpd
-#EXTINF:-1 tvg-id="RaiScuola.it" tvg-logo="https://i.ibb.co/TMbz8hG8/Italiana.png",Italiana (Rai Play)
+#EXTINF:-1 tvg-id="Italiana.it" tvg-logo="https://i.ibb.co/TMbz8hG8/Italiana.png",Italiana (Rai Play)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011&output=7&forceUserAgent=raiplayappletv
-#EXTINF:-1 tvg-id="RaiScuola.it" tvg-logo="https://i.ibb.co/TMbz8hG8/Italiana.png",Italiana (m3u8)
+#EXTINF:-1 tvg-id="Italiana.it" tvg-logo="https://i.ibb.co/TMbz8hG8/Italiana.png",Italiana (m3u8)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raiscuola3-live.akamaized.net/hls/live/2018016/raiscuola3/raiscuola3/playlist.m3u8
-#EXTINF:-1 tvg-id="RaiScuola.it" tvg-logo="https://i.ibb.co/TMbz8hG8/Italiana.png",Italiana (mpd)
+#EXTINF:-1 tvg-id="Italiana.it" tvg-logo="https://i.ibb.co/TMbz8hG8/Italiana.png",Italiana (mpd)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=910188661b9c3e228f0e54464d6b6ce3:d0a4dd15e0749f0121f1f560fe8afd92
