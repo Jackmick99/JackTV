@@ -3,9 +3,11 @@ import os
 import re
 import subprocess
 import tempfile
+import time
 import unicodedata
 from pathlib import Path
 from urllib.parse import urlparse
+from urllib.request import Request, urlopen
 
 CHANNELS = [
     dict(name="TRM H24", channel_id="UCWxP-YJ_4OVmcKuwzmhW42Q",
@@ -293,30 +295,106 @@ def update_single(channel, stream):
     path = Path(channel["output"])
     atomic_write(path, f'#EXTM3U\n#EXTINF:-1,{channel["name"]}\n{stream}\n'.encode("utf-8"))
 
+# A YouTube manifest usually expires six hours after extraction.
+# Refresh roughly hourly, with more frequent scheduling opportunities.
+REFRESH_MARGIN = 5 * 3600
+REMOTE_MIN_MARGIN = 30 * 60
+
+def manifest_expiry(url):
+    try:
+        p = urlparse(url or "")
+        if (p.scheme != "https" or p.hostname != "manifest.googlevideo.com"
+                or p.username or p.password or p.port not in (None, 443)
+                or not p.path.startswith("/api/manifest/")
+                or ".m3u8" not in p.path.lower()):
+            return 0
+        m = re.search(r"(?:/expire/|[?&]expire=)(\d{10})(?:/|&|$)", url)
+        return int(m.group(1)) if m else 0
+    except (ValueError, TypeError):
+        return 0
+
+def playlist_stream(content, name):
+    lines = content.splitlines()
+    start = find_channel(lines, name)
+    if start is None:
+        return None
+    try:
+        return lines[url_index(lines, start)].strip()
+    except ValueError:
+        return None
+
+def read_local_stream(channel):
+    path = Path("playlist.m3u")
+    try:
+        return playlist_stream(path.read_text(encoding="utf-8"), channel["name"])
+    except (OSError, UnicodeError):
+        return None
+
+def read_remote_text(repo, path):
+    # Read the public counterpart directly from its branch, not from Pages.
+    # Cache busting prevents stale raw CDN responses.
+    url = f"https://raw.githubusercontent.com/Jackmick99/{repo}/main/{path}?refresh={int(time.time())}"
+    req = Request(url, headers={"User-Agent": "JackTV-sync/1.0", "Cache-Control": "no-cache"})
+    try:
+        with urlopen(req, timeout=8) as response:
+            data = response.read(4 * 1024 * 1024 + 1)
+        if len(data) > 4 * 1024 * 1024:
+            return ""
+        return data.decode("utf-8")
+    except (OSError, UnicodeError, ValueError):
+        return ""
+
+def remote_streams():
+    return {c["name"]: playlist_stream(read_remote_text("youtube-m3u", c["output"]), c["name"]) for c in CHANNELS}
+
 def main():
     cookies = os.environ.get("YOUTUBE_COOKIES")
-    if not cookies:
-        raise SystemExit("Secret YOUTUBE_COOKIES non trovato")
-    successes = 0
+    force = os.environ.get("GITHUB_EVENT_NAME") != "schedule"
+    remote = remote_streams()
+    counts = dict(extracted=0, synced=0, fresh=0, failed=0)
     with tempfile.TemporaryDirectory() as directory:
         cookie = Path(directory) / "cookies.txt"
-        cookie.write_text(cookies, encoding="utf-8")
-        cookie.chmod(0o600)
+        if cookies:
+            cookie.write_text(cookies, encoding="utf-8")
+            cookie.chmod(0o600)
         for channel in CHANNELS:
-            print(f'--- {channel["name"]} ---', flush=True)
+            name = channel["name"]
+            print(f"--- {name} ---", flush=True)
             try:
-                stream = extract(cookie, channel)
-                if not stream:
-                    print(f'AVVISO: {channel["name"]}: nessuna diretta HLS valida; voce precedente conservata.')
+                local = read_local_stream(channel)
+                other = remote.get(name)
+                local_exp = manifest_expiry(local)
+                other_exp = manifest_expiry(other)
+                now = time.time()
+                # Never replace a newer manifest with an older one.
+                if other_exp > local_exp and other_exp > now + REMOTE_MIN_MARGIN:
+                    update_jacktv(channel, other)
+                    local, local_exp = other, other_exp
+                    counts["synced"] += 1
+                    print(f"{name}: sincronizzato dal repository gemello.", flush=True)
+                if not force and local_exp > now + REFRESH_MARGIN:
+                    counts["fresh"] += 1
+                    print(f"{name}: gia aggiornato, estrazione non necessaria.", flush=True)
                     continue
-                update_jacktv(channel, stream)
-                successes += 1
-                print(f'{channel["name"]}: aggiornato.')
+                stream = extract(cookie, channel) if cookies else None
+                if stream and manifest_expiry(stream) > max(local_exp, time.time() + REMOTE_MIN_MARGIN):
+                    update_jacktv(channel, stream)
+                    counts["extracted"] += 1
+                    print(f"{name}: aggiornato.", flush=True)
+                elif local_exp > time.time():
+                    counts["fresh"] += 1
+                    print(f"AVVISO: {name}: nessun link piu recente, mantenuto quello non scaduto.", flush=True)
+                else:
+                    counts["failed"] += 1
+                    print(f"AVVISO: {name}: nessuna diretta valida; voce precedente conservata.", flush=True)
             except Exception as exc:
-                print(f'ERRORE: {channel["name"]}: {type(exc).__name__}; voce precedente conservata.')
-    print(f"Canali aggiornati: {successes}/{len(CHANNELS)}")
-    if not successes:
-        raise SystemExit("Nessuna diretta valida")
+                counts["failed"] += 1
+                print(f"ERRORE: {name}: {type(exc).__name__}; controllare il canale.", flush=True)
+    valid = sum(manifest_expiry(read_local_stream(c)) > time.time() for c in CHANNELS)
+    print(f"Link non scaduti: {valid}/{len(CHANNELS)} (scadenza, non test di riproduzione)")
+    print(f"Estrazioni: {counts['extracted']}; sincronizzazioni: {counts['synced']}; conservati: {counts['fresh']}; errori: {counts['failed']}")
+    if not valid:
+        raise SystemExit("Nessuna diretta non scaduta")
 
 if __name__ == "__main__":
     main()
