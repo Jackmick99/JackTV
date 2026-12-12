@@ -290,12 +290,11 @@
       ]
     },
     {
-      "id": "RaiScuola.it",
-      "name": "Rai Scuola",
-      "source_url": "https://epg.zappr.stream/it/dtt/national.json",
-      "format": "zappr",
-      "source_id": "rai-scuola",
-      "provider": "raiplay"
+      "id": "Italiana.it",
+      "name": "Italiana",
+      "source_url": "https://tvit.leicaflorianrobert.dev/epg/list.xml",
+      "format": "xmltv",
+      "source_id": "italiana"
     },
     {
       "id": "RaiStoria.it",
