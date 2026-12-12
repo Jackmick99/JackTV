@@ -306,7 +306,11 @@ def main(argv=None):
     fresh = sum(c["status"] == "fresh" for c in report)
     missing = sum(c["status"] == "missing" for c in report)
     fallback = sum(c["status"] == "previous" for c in report)
-    # Publish when at least 90% of the reviewed channels have a fresh guide.\n    # A small number of channels can legitimately have no future listings even\n    # while every source is reachable; blocking the whole EPG would leave users\n    # with an older, fully expired guide. Keep a 10% hard ceiling for missing IDs.\n    accepted = fresh >= len(channels) * .90 and missing <= len(channels) * .10
+    # Publish when at least 90% of the reviewed channels have a fresh guide.
+    # A small number of channels can legitimately have no future listings even
+    # while every source is reachable; blocking the whole EPG would leave users
+    # with an older, fully expired guide. Keep a 10% hard ceiling for missing IDs.
+    accepted = fresh >= len(channels) * .90 and missing <= len(channels) * .10
     status = {"checked_at": now.isoformat(), "accepted": accepted,
               "channels": len(channels), "fresh": fresh, "previous": fallback,
               "missing": missing, "unknown_playlist_ids": unknown,
