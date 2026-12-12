@@ -349,7 +349,7 @@ def remote_streams():
 
 def main():
     cookies = os.environ.get("YOUTUBE_COOKIES")
-    force = os.environ.get("GITHUB_EVENT_NAME") != "schedule"
+    force = os.environ.get("GITHUB_EVENT_NAME") not in ("schedule", "push")
     remote = remote_streams()
     counts = dict(extracted=0, synced=0, fresh=0, failed=0)
     with tempfile.TemporaryDirectory() as directory:
