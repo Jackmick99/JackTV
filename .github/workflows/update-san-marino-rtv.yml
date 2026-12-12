@@ -135,7 +135,7 @@ jobs:
               i=index(anchor)
               if i is None:
                   raise SystemExit("Existing RTV San Marino entry not found; no insertion performed")
-              lines[i:i]=['#EXTINF:-1 tvg-id="RTVSanMarino.it",'+name,'#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)',stream]
+              lines[i:i]=['#EXTINF:-1 tvg-id="RTVSanMarino.it" tvg-logo="https://www.litaliaindigitale.it/wp-content/uploads/2026/08/RTV-550-SAN-MARINO.png",'+name,'#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)',stream]
           tmp=path.with_suffix(".m3u.tmp")
           tmp.write_bytes((newline.join(lines)+(newline if raw.endswith(b"\n") else "")).encode("utf-8"))
           tmp.replace(path)
