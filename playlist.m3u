@@ -401,25 +401,25 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/14f95bf5f56acc74e91f151fca
 #EXTINF:-1 tvg-id="RaiMovie.it" tvg-logo="https://i.ibb.co/PxVKTpR/Senza-titolo-2.png",Rai Movie (Tvheadend Sardegna)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/24bcac4a52bb76671cf99f7b6413f90c?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://i.ibb.co/DD0HcTV/Senza-titolo-3.png",Rai News 24 (Rai Play)
+#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png",Rai News 24 (Rai Play)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1&output=7&forceUserAgent=raiplayappletv
-#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://i.ibb.co/DD0HcTV/Senza-titolo-3.png",Rai News 24 (Tvheadend Veneto)
+#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png",Rai News 24 (Tvheadend Veneto)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-veneto1.zappr.stream/stream/channel/0cf59b9d43db424395709bd20edf339b?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://i.ibb.co/DD0HcTV/Senza-titolo-3.png",Rai News 24 (Tvheadend Sardegna)
+#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png",Rai News 24 (Tvheadend Sardegna)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/22c9cf9281c1eeacbba950a3937ca364?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://i.ibb.co/DD0HcTV/Senza-titolo-3.png",Rai News 24 (ilGlobo)
+#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png",Rai News 24 (ilGlobo)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
-#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://i.ibb.co/DD0HcTV/Senza-titolo-3.png",Rai News 24 (Samsung Tv)
+#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png",Rai News 24 (Samsung Tv)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT3200004WU
-#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://i.ibb.co/DD0HcTV/Senza-titolo-3.png",Rai News 24 (m3u8/VPN CH)
+#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png",Rai News 24 (m3u8/VPN CH)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://viamotionhsi.netplus.ch/live/eds/rainews/browser-HLS8/rainews.m3u8
-#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://i.ibb.co/DD0HcTV/Senza-titolo-3.png",Rai News 24 (mpd/VPN CH)
+#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png",Rai News 24 (mpd/VPN CH)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://viamotionhsi.netplus.ch/live/eds/rainews/browser-dash/rainews.mpd
 #EXTINF:-1 tvg-id="RaiSport.it" tvg-logo="https://i.ibb.co/x6dLpDH/rai-sport.png",Rai Sport HD (Rai Play)
@@ -615,13 +615,13 @@ https://raievent4-live.akamaized.net/hls/live/619181/raievent4/raievent4/raieven
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play Sport 3
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay6/hls/playlist_mo.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/DD0HcTV/Senza-titolo-3.png",Rai News Extra 1
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png",Rai News Extra 1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdng7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainewsextra1/hls/playlist_mo.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/DD0HcTV/Senza-titolo-3.png",Rai News Extra 2
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png",Rai News Extra 2
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdng7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainewsextra2/hls/playlist_mo.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/DD0HcTV/Senza-titolo-3.png",Rai News Extra 3
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png",Rai News Extra 3
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdng7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainewsextra3/hls/playlist_mo.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",M. Play (m3u8)

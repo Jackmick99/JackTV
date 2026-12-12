@@ -135,6 +135,7 @@
 | Radiolina | <img src="https://i.ibb.co/F8HYMMd/radiolina.png" width="50"> |
 | Rai 4K | <img src="https://i.ibb.co/NsrDW8b/rai-4k.png" width="50"> |
 | Rai Italia | <img src="https://i.postimg.cc/wvmMQgtP/Rai-Italia.png" width="50"> |
+| Rai News 24 | <img src="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png" width="50"> |
 | Rai World Premium | <img src="https://i.postimg.cc/HxHRBtjg/Rai-World-Premium.png" width="50"> |
 | Rds Next | <img src="https://i.ibb.co/bNXkS3m/rds-next.png" width="50"> |
 | Real Time | <img src="https://i.postimg.cc/NFCshzPg/Real-Time.png" width="50"> |
