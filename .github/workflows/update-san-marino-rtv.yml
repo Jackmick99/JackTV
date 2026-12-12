@@ -100,7 +100,7 @@ jobs:
           import os,re,time
           from pathlib import Path
           from urllib.parse import urlsplit,unquote
-          name="RTV San Marino (Sito ufficiale)"
+          name="RTV San Marino"
           anchor="RTV San Marino (Tvheadend Veneto)"
           path=Path("playlist.m3u")
           raw=path.read_bytes()
