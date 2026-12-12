@@ -330,10 +330,30 @@ def read_local_stream(channel):
     except (OSError, UnicodeError):
         return None
 
-def read_remote_text(repo, path):
-    # Read the public counterpart directly from its branch, not from Pages.
-    # Cache busting prevents stale raw CDN responses.
-    url = f"https://raw.githubusercontent.com/Jackmick99/{repo}/main/{path}?refresh={int(time.time())}"
+def remote_revision(repo):
+    # Resolve one immutable commit before reading individual files.
+    # This avoids mixing old and new CDN-cached copies of the main branch.
+    try:
+        p = subprocess.run(
+            ["git", "-c", "http.extraHeader=", "ls-remote", "--exit-code",
+             f"https://github.com/Jackmick99/{repo}.git", "refs/heads/main"],
+            capture_output=True, text=True, timeout=12,
+            env={**os.environ, "GIT_TERMINAL_PROMPT": "0"},
+        )
+        if p.returncode == 0:
+            revision = p.stdout.split()[0]
+            if re.fullmatch(r"[a-f0-9]{40}", revision):
+                return revision
+    except (OSError, subprocess.TimeoutExpired, IndexError):
+        pass
+    print("AVVISO: revisione remota non disponibile; proseguo con estrazione locale.", flush=True)
+    return None
+
+def read_remote_text(repo, revision, path):
+    if not revision:
+        return ""
+    # Immutable commit URL: all channels come from the same snapshot.
+    url = f"https://raw.githubusercontent.com/Jackmick99/{repo}/{revision}/{path}"
     req = Request(url, headers={"User-Agent": "JackTV-sync/1.0", "Cache-Control": "no-cache"})
     try:
         with urlopen(req, timeout=8) as response:
@@ -345,7 +365,8 @@ def read_remote_text(repo, path):
         return ""
 
 def remote_streams():
-    return {c["name"]: playlist_stream(read_remote_text("youtube-m3u", c["output"]), c["name"]) for c in CHANNELS}
+    revision = remote_revision("youtube-m3u")
+    return {c["name"]: playlist_stream(read_remote_text("youtube-m3u", revision, c["output"]), c["name"]) for c in CHANNELS}
 
 def main():
     cookies = os.environ.get("YOUTUBE_COOKIES")
