@@ -614,7 +614,7 @@ https://raievent1-live.akamaized.net/hls/live/619178/raievent1/raievent1/raieven
 https://raievent4-live.akamaized.net/hls/live/619181/raievent4/raievent4/raievent4_2400/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Play Sport 3
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay6/hls/playlist_mo.m3u8
+https://raievent3-live.akamaized.net/hls/live/619180/raievent3/raievent3/raievent3_2400/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png",Rai News Extra 1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdng7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainewsextra1/hls/playlist_mo.m3u8
