@@ -608,7 +608,7 @@ https://streamcdnm9-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay5/hls/play
 https://streamcdnm9-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay6/hls/playlist_mo.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play Sport 1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay4/hls/playlist_mo.m3u8
+https://raievent1-live.akamaized.net/hls/live/619178/raievent1/raievent1/raievent1_2400/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play Sport 2
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raievent4-live.akamaized.net/hls/live/619181/raievent4/raievent4/raievent4_2400/chunklist.m3u8
