@@ -573,46 +573,46 @@ https://421b2081187a40368f24e4fb496bfc26.msvdn.net/channel3/manifest.mpd
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/x6gWSQR/Supertennis.png",Supertennis Plus 4
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://421b2081187a40368f24e4fb496bfc26.msvdn.net/channel4/manifest.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Generic
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Generic
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raigeneric1-live.akamaized.net/hls/live/619171/raigeneric1/raigeneric1/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Generic 2
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Generic 2
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raigeneric2-live.akamaized.net/hls/live/619173/raigeneric2/raigeneric2/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Generic 3
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Generic 3
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raigeneric3-live.akamaized.net/hls/live/619174/raigeneric3/raigeneric3/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Generic 4
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Generic 4
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raigeneric4-live.akamaized.net/hls/live/619175/raigeneric4/raigeneric4/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Generic 5
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Generic 5
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raigeneric5-live.akamaized.net/hls/live/619177/raigeneric5/raigeneric5/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Play
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdnr14-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay/hls/playlist_mo.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play 2
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Play 2
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdnr14-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay2/hls/playlist_mo.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play 3
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Play 3
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdnr14-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay3/hls/playlist_mo.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play 4
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Play 4
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdnm9-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay4/hls/playlist_mo.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play 5
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Play 5
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdnm9-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay5/hls/playlist_mo.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play 6
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Play 6
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdnm9-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay6/hls/playlist_mo.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play Sport 1
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Play Sport 1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raievent1-live.akamaized.net/hls/live/619178/raievent1/raievent1/raievent1_2400/chunklist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play Sport 2
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Play Sport 2
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raievent4-live.akamaized.net/hls/live/619181/raievent4/raievent4/raievent4_2400/chunklist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/0sVHtpR/rai-play.png",Rai Play Sport 3
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Play Sport 3
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/raiplay6/hls/playlist_mo.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png",Rai News Extra 1
