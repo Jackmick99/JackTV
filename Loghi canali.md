@@ -103,6 +103,7 @@
 | La7 | <img src="https://i.ibb.co/nmRntCm/la7.png" width="50"> |
 | M6 | <img src="https://i.ibb.co/qkzKkBx/M6.png" width="50"> |
 | Match Music | <img src="https://i.ibb.co/FqH5LHn3/Match-music.png" width="50"> |
+| Mediaset Infinity | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png" width="50"> |
 | Mediaset Italia | <img src="https://i.postimg.cc/YqkN0yZk/Mediaset-Italia.png" width="50"> |
 | Mega | <img src="https://i.postimg.cc/MTJnxt72/Mega.png" width="50"> |
 | Msnbc | <img src="https://i.ibb.co/KN3KpLL/msnbc.png" width="50"> |

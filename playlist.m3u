@@ -624,46 +624,46 @@ https://streamcdng7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainewsextra2/hls
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png",Rai News Extra 3
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdng7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainewsextra3/hls/playlist_mo.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",M. Play (m3u8)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",M. Play (m3u8)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live02-col.msf.cdn.mediaset.net/live/ch-b1/b1-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",M. Play (mpd)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",M. Play (mpd)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live03-col.msf.cdn.mediaset.net/live/ch-b1/b1-clr.isml/manifest.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",M. Play 2 (m3u8)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",M. Play 2 (m3u8)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live02-col.msf.cdn.mediaset.net/live/ch-b2/b2-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",M. Play 2 (mpd)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",M. Play 2 (mpd)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live03-col.msf.cdn.mediaset.net/live/ch-b2/b2-clr.isml/manifest.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",M. Play 3 (m3u8)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",M. Play 3 (m3u8)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live02-col.msf.cdn.mediaset.net/live/ch-b3/b3-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",M. Play 3 (mpd)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",M. Play 3 (mpd)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live03-col.msf.cdn.mediaset.net/live/ch-b3/b3-clr.isml/manifest.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",M. Play 4 (m3u8)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",M. Play 4 (m3u8)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live02-col.msf.cdn.mediaset.net/live/ch-b4/b4-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",M. Play 4 (mpd)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",M. Play 4 (mpd)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live03-col.msf.cdn.mediaset.net/live/ch-b4/b4-clr.isml/manifest.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",GF Regia 1 (m3u8)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",GF Regia 1 (m3u8)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live02-seg.msf.cdn.mediaset.net/live/ch-b7/b7-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",GF Regia 1 (mpd)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",GF Regia 1 (mpd)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live03-col.msf.cdn.mediaset.net/live/ch-b7/b7-clr.isml/manifest.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",GF Regia 2 (m3u8)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",GF Regia 2 (m3u8)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live02-seg.msf.cdn.mediaset.net/live/ch-b8/b8-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",GF Regia 2 (mpd)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",GF Regia 2 (mpd)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live03-col.msf.cdn.mediaset.net/live/ch-b8/b8-clr.isml/manifest.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",GF Un'ora fa... (m3u8)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",GF Un'ora fa... (m3u8)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live02-seg.msf.cdn.mediaset.net/live/ch-b9/b9-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/LCVbYy7/mediaset-infinity.png",GF Un'ora fa... (mpd)
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",GF Un'ora fa... (mpd)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live03-col.msf.cdn.mediaset.net/live/ch-b9/b9-clr.isml/manifest.mpd
 #EXTINF:-1 tvg-id="MediasetExtra.it" tvg-logo="https://i.ibb.co/WHPz4yh/Senza-titolo-1.png",Mediaset Extra (m3u8)
