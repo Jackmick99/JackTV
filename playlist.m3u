@@ -125,7 +125,7 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
 #EXTINF:-1 tvg-id="RTVSanMarino.it" tvg-logo="https://www.litaliaindigitale.it/wp-content/uploads/2026/08/RTV-550-SAN-MARINO.png",RTV San Marino
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://smrtvlive.b-cdn.net/bcdn_token=VSe0qDb7pH9dqUrTIU2GS8_ZMk7OWRF1UZWzaJmkSeo&token_path=%2Flive&expires=1797198373/live/smrtv-ch01/playlist.m3u8
+https://smrtvlive.b-cdn.net/bcdn_token=lWn3iOEgo9M2mVD5xq7hRb6Sln6yqz-f0r7QJN3P5bU&token_path=%2Flive&expires=1797202868/live/smrtv-ch01/playlist.m3u8
 #EXTINF:-1 tvg-id="RTVSanMarino.it" tvg-logo="https://www.litaliaindigitale.it/wp-content/uploads/2026/08/RTV-550-SAN-MARINO.png",RTV San Marino (Tvheadend Veneto)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-veneto1.zappr.stream/stream/channel/87f4f74b20d45931d6a071e5672c792e?profile=webtv-vp8-vorbis-webm
