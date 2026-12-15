@@ -490,12 +490,14 @@ https://viamotionhsi.netplus.ch/live/eds/raigulp/browser-dash/raigulp.mpd
 #EXTINF:-1 tvg-id="RaiYoyo.it" tvg-logo="https://i.imgur.com/DRSa3ys.png",Rai Yoyo (Rai Play)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746899&output=7&forceUserAgent=raiplayappletv
+#EXTINF:-1 tvg-id="RaiYoyo.it" tvg-logo="https://i.imgur.com/DRSa3ys.png",Rai Yoyo (mpd)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f001ecc9f7aa3b91aa8b263b6cf6fe2d:eb3d95d8194851e23cd007813de079c7
+https://wp13-s-anp33343334-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV00472/stb-dash-sd-avc/SV00472.mpd
 #EXTINF:-1 tvg-id="Italiana.it" tvg-logo="https://i.ibb.co/TMbz8hG8/Italiana.png",Italiana (Rai Play)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011&output=7&forceUserAgent=raiplayappletv
-#EXTINF:-1 tvg-id="Italiana.it" tvg-logo="https://i.ibb.co/TMbz8hG8/Italiana.png",Italiana (m3u8)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://raiscuola3-live.akamaized.net/hls/live/2018016/raiscuola3/raiscuola3/playlist.m3u8
 #EXTINF:-1 tvg-id="Italiana.it" tvg-logo="https://i.ibb.co/TMbz8hG8/Italiana.png",Italiana (mpd)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
