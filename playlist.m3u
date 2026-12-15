@@ -842,6 +842,30 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/f45411aa9ea3ca6364b50950f1
 #EXTINF:-1 tvg-id="Cartoonito.it" tvg-logo="https://i.postimg.cc/gcCzRrYf/Cartoonito.png",Cartoonito (Tvheadend Sardegna)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/90bec84031043d9e421c2ad1d61d56c6?profile=webtv-vp8-vorbis-webm
+#EXTINF:-1 tvg-id="K2.it" tvg-logo="https://i.postimg.cc/G2Q7pwR1/K2.png",K2 (m3u8)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://live02-col.msf.cdn.mediaset.net/live/ch-2k/2k-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="K2.it" tvg-logo="https://i.postimg.cc/G2Q7pwR1/K2.png",K2 (mpd)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://live03-col.msf.cdn.mediaset.net/live/ch-2k/2k-clr.isml/manifest.mpd
+#EXTINF:-1 tvg-id="K2.it" tvg-logo="https://i.postimg.cc/G2Q7pwR1/K2.png",K2 (Tvheadend Veneto)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://tvheadend-veneto1.zappr.stream/stream/channel/e9c053f18f7e6201c168529c28c7cae4?profile=webtv-vp8-vorbis-webm
+#EXTINF:-1 tvg-id="K2.it" tvg-logo="https://i.postimg.cc/G2Q7pwR1/K2.png",K2 (Tvheadend Sardegna)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://tvheadend-sardegna1.zappr.stream/stream/channel/99090a836bf8be136d2909bbf6c92c91?profile=webtv-vp8-vorbis-webm
+#EXTINF:-1 tvg-id="frisbee.it" tvg-logo="https://i.postimg.cc/52s28jmH/frisbee.png",Frisbee (m3u8)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://live02-col.msf.cdn.mediaset.net/live/ch-fk/fk-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="frisbee.it" tvg-logo="https://i.postimg.cc/52s28jmH/frisbee.png",Frisbee (mpd)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://live03-col.msf.cdn.mediaset.net/live/ch-fk/fk-clr.isml/manifest.mpd
+#EXTINF:-1 tvg-id="frisbee.it" tvg-logo="https://i.postimg.cc/52s28jmH/frisbee.png",frisbee (Tvheadend Veneto)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://tvheadend-veneto1.zappr.stream/stream/channel/2b0650148b360663ddcf1404cb5bae68?profile=webtv-vp8-vorbis-webm
+#EXTINF:-1 tvg-id="frisbee.it" tvg-logo="https://i.postimg.cc/52s28jmH/frisbee.png",frisbee (Tvheadend Sardegna)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://tvheadend-sardegna1.zappr.stream/stream/channel/daa0b1d06c5cc022ad1c746d9a10c4a6?profile=webtv-vp8-vorbis-webm
 #EXTINF:-1 tvg-id="105Tv.it" tvg-logo="https://i.ibb.co/MNkKY92/Senza-titolo-1.png",105 Tv (m3u8)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8
@@ -991,30 +1015,6 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/c593ef858055440c26f6e9e073
 #EXTINF:-1 tvg-id="DiscoveryTurbo.it" tvg-logo="https://i.postimg.cc/rs9SQPFn/Discovery-Turbo.png",Discovery Turbo (Tvheadend Sardegna)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/1db8adc5d9eee703bc09d37b972443f9?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="frisbee.it" tvg-logo="https://i.postimg.cc/52s28jmH/frisbee.png",Frisbee (m3u8)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://live02-col.msf.cdn.mediaset.net/live/ch-fk/fk-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="frisbee.it" tvg-logo="https://i.postimg.cc/52s28jmH/frisbee.png",Frisbee (mpd)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://live03-col.msf.cdn.mediaset.net/live/ch-fk/fk-clr.isml/manifest.mpd
-#EXTINF:-1 tvg-id="frisbee.it" tvg-logo="https://i.postimg.cc/52s28jmH/frisbee.png",frisbee (Tvheadend Veneto)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://tvheadend-veneto1.zappr.stream/stream/channel/2b0650148b360663ddcf1404cb5bae68?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="frisbee.it" tvg-logo="https://i.postimg.cc/52s28jmH/frisbee.png",frisbee (Tvheadend Sardegna)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://tvheadend-sardegna1.zappr.stream/stream/channel/daa0b1d06c5cc022ad1c746d9a10c4a6?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="K2.it" tvg-logo="https://i.postimg.cc/G2Q7pwR1/K2.png",K2 (m3u8)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://live02-col.msf.cdn.mediaset.net/live/ch-2k/2k-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="K2.it" tvg-logo="https://i.postimg.cc/G2Q7pwR1/K2.png",K2 (mpd)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://live03-col.msf.cdn.mediaset.net/live/ch-2k/2k-clr.isml/manifest.mpd
-#EXTINF:-1 tvg-id="K2.it" tvg-logo="https://i.postimg.cc/G2Q7pwR1/K2.png",K2 (Tvheadend Veneto)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://tvheadend-veneto1.zappr.stream/stream/channel/e9c053f18f7e6201c168529c28c7cae4?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="K2.it" tvg-logo="https://i.postimg.cc/G2Q7pwR1/K2.png",K2 (Tvheadend Sardegna)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://tvheadend-sardegna1.zappr.stream/stream/channel/99090a836bf8be136d2909bbf6c92c91?profile=webtv-vp8-vorbis-webm
 #EXTINF:-1 tvg-id="Super!.it" tvg-logo="https://i.postimg.cc/vZsMLBp0/Super.png",Super!
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist_dvr.m3u8
