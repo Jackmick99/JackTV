@@ -522,7 +522,10 @@ https://wp13-s-anp33343334-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV00472/s
 #EXTINF:-1 tvg-id="Italiana.it" tvg-logo="https://i.ibb.co/TMbz8hG8/Italiana.png",Italiana (Rai Play)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011&output=7&forceUserAgent=raiplayappletv
-#EXTINF:-1 tvg-id="Italiana.it" tvg-logo="https://i.ibb.co/TMbz8hG8/Italiana.png",Italiana (mpd)
+#EXTINF:-1 tvg-id="Italiana.it" tvg-logo="https://i.ibb.co/TMbz8hG8/Italiana.png",Italiana (mpd 1)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://raiscuola1-dash-live.akamaized.net/dash/live/663975/raiscuola1/manifest.mpd
+#EXTINF:-1 tvg-id="Italiana.it" tvg-logo="https://i.ibb.co/TMbz8hG8/Italiana.png",Italiana (mpd 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=910188661b9c3e228f0e54464d6b6ce3:d0a4dd15e0749f0121f1f560fe8afd92
