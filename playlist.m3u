@@ -877,9 +877,16 @@ https://tvheadend-sardegna1.zappr.stream/stream/channel/90bec84031043d9e421c2ad1
 #EXTINF:-1 tvg-id="K2.it" tvg-logo="https://i.postimg.cc/G2Q7pwR1/K2.png",K2 (m3u8)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live02-col.msf.cdn.mediaset.net/live/ch-2k/2k-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="K2.it" tvg-logo="https://i.postimg.cc/G2Q7pwR1/K2.png",K2 (mpd)
+#EXTINF:-1 tvg-id="K2.it" tvg-logo="https://i.postimg.cc/G2Q7pwR1/K2.png",K2 (mpd 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live03-col.msf.cdn.mediaset.net/live/ch-2k/2k-clr.isml/manifest.mpd
+#EXTINF:-1 tvg-id="K2.it" tvg-logo="https://i.postimg.cc/G2Q7pwR1/K2.png",K2 (mpd 2)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=01010dbb15af95a17086d1c21d5158df:3a167d7de6361eefe75d6d4eca03aa2a
+#KODIPROP:inputstream.adaptive.license_key=0102ec0417e0159d451394828b608b28:eed709c12d9202009dc6d105c957a080
+#KODIPROP:inputstream.adaptive.license_key=0100ba5d29a372845ef226049f684ec5:cb0e3ac2559b4537cffcd130644e5217
+https://cf.live.dplus.eu.prd.media.max.com/live/use1/a6b_CiwzNjZhN2QwMS03OGY4LTU2OGItYTQyOS01NGRjYzVmNmExZDYtdXMtZWFzdBINYm9sdC1nbG8tcHJvZBoTEhFwYWNrYWdlci1tcDQtY2VuYw/token=Expires=1797548734&KeyName=95d1d182-dfcc-44e8-b843-3b8354ff05cc&Info=eyJ1c2VySWQiOiJVU0VSSUQ6Ym9sdDozOWUxMDM2Ny0yOTg4LTQyMWItOTYyNS0xODMwMjI0ZWQzZmQiLCJkZXZpY2UiOiJkYTQ2MmMyZC0zNmEwLTRmNGEtOWUxMC0wNWYzNjVlNjFjMjgiLCJzZXNzaW9uSWQiOiI4YmI1MGFjOS1mYmFhLTQ4ZTEtYjlmYi0wNjgxYjdhMjU3MGMiLCJlZGl0SWQiOiIzNjZhN2QwMS03OGY4LTU2OGItYTQyOS01NGRjYzVmNmExZDYiLCJnZW8iOiJJVCIsInRpbWVzdGFtcCI6IjIwMjYtMTItMTZUMjM6MDU6MzRaIiwidGVuYW50IjoiZHBsdXMifQ==&gallow=IT&Signature=d28a547844cc248f77c25e940a5b34615f6d6a764319ff940272a2e05f5a9ae3/main.mpd?loid=prd-wbd-amer-live-lss&manifest-params=prod-20261216%7CSQVlJJD_ndZQCxtYBexfqFb5-RRPdiiA0uV6vW6MZMU%3D%7CYWRtby50eXBlPXJ1bmRtYyZkdXJhdGlvbj0yMTYwMCZmLmF1ZGlvQ29kZWM9aGVhYWMmZi5hdWRpb1RyYWNrPWVuJTdDcHJvZ3JhbSZmLmF1ZGlvVHJhY2s9aXQlN0Nwcm9ncmFtJmYudmlkZW9Db2RlYz1hdmMmZi52aWRlb0R5bmFtaWNSYW5nZT1zZHImZi52aWRlb01heEhlaWdodD03MjAmZi52aWRlb01heFdpZHRoPTEyODAmaW5jbHVkZUFkc0FmdGVyPTIwMjYtMTItMTZUMjMlM0EwMCUzQTAwWiZyLm1hbmlmZXN0PWxpdmUlMkZ1c2UxJTJGYTZiX0Npd3pOalpoTjJRd01TMDNPR1k0TFRVMk9HSXRZVFF5T1MwMU5HUmpZelZtTm1FeFpEWXRkWE10WldGemRCSU5ZbTlzZEMxbmJHOHRjSEp2WkJvVEVoRndZV05yWVdkbGNpMXRjRFF0WTJWdVl3JTJGbWFpbi5tcGQmc3RhcnQ9MjAyNi0xMi0xNlQyMyUzQTA1JTNBMDBa&rtype=admo&CMCD=cid%3D%22366a7d01-78f8-568b-a429-54dcc5f6a1d6%22%2Cot%3Dm%2Csf%3Dd%2Csid%3D%228bb50ac9-fbaa-48e1-b9fb-0681b7a2570c%22
 #EXTINF:-1 tvg-id="K2.it" tvg-logo="https://i.postimg.cc/G2Q7pwR1/K2.png",K2 (Tvheadend Veneto)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-veneto1.zappr.stream/stream/channel/e9c053f18f7e6201c168529c28c7cae4?profile=webtv-vp8-vorbis-webm
@@ -889,9 +896,16 @@ https://tvheadend-sardegna1.zappr.stream/stream/channel/99090a836bf8be136d2909bb
 #EXTINF:-1 tvg-id="frisbee.it" tvg-logo="https://i.postimg.cc/52s28jmH/frisbee.png",Frisbee (m3u8)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live02-col.msf.cdn.mediaset.net/live/ch-fk/fk-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="frisbee.it" tvg-logo="https://i.postimg.cc/52s28jmH/frisbee.png",Frisbee (mpd)
+#EXTINF:-1 tvg-id="frisbee.it" tvg-logo="https://i.postimg.cc/52s28jmH/frisbee.png",Frisbee (mpd 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live03-col.msf.cdn.mediaset.net/live/ch-fk/fk-clr.isml/manifest.mpd
+#EXTINF:-1 tvg-id="frisbee.it" tvg-logo="https://i.postimg.cc/52s28jmH/frisbee.png",Frisbee (mpd 2)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=01018590ee8718d526c3da96f22216fc:b0cddac881058d9cc5e057dbac7ed826
+#KODIPROP:inputstream.adaptive.license_key=0102259b1109135dc496194857380cf8:0eec99deb59dc6991c6c7cea4c41a64a
+#KODIPROP:inputstream.adaptive.license_key=01000c556114ed472c4affc91caf1bac:76b1c243b54f48913970a922b17c2c7e
+https://cf.live.dplus.eu.prd.media.max.com/live/use1/18f_Ciw5NWUyOWJmMy0wNTkzLTU1ODktYmY2My0xMzM0NTZlZDAyNGMtdXMtZWFzdBINYm9sdC1nbG8tcHJvZBoTEhFwYWNrYWdlci1tcDQtY2VuYw/token=Expires=1797548948&KeyName=95d1d182-dfcc-44e8-b843-3b8354ff05cc&Info=eyJ1c2VySWQiOiJVU0VSSUQ6Ym9sdDozOWUxMDM2Ny0yOTg4LTQyMWItOTYyNS0xODMwMjI0ZWQzZmQiLCJkZXZpY2UiOiJkYTQ2MmMyZC0zNmEwLTRmNGEtOWUxMC0wNWYzNjVlNjFjMjgiLCJzZXNzaW9uSWQiOiI3NjY4NjI4ZS1iMDgxLTRkY2QtYjdiMi04MDZiNmU2MTI0NDQiLCJlZGl0SWQiOiI5NWUyOWJmMy0wNTkzLTU1ODktYmY2My0xMzM0NTZlZDAyNGMiLCJnZW8iOiJJVCIsInRpbWVzdGFtcCI6IjIwMjYtMTItMTZUMjM6MDk6MDhaIiwidGVuYW50IjoiZHBsdXMifQ==&gallow=IT&Signature=a460995a9330ba6fe4b110f2d25695728e67f5b3092152492a79b4348883e4d5/main.mpd?loid=prd-wbd-amer-live-lss&manifest-params=prod-20261216%7CCbtNsUvKhSxkoNSaxApSGb6bZYVB0kMsbbEF1YYa1uI%3D%7CYWRtby50eXBlPXJ1bmRtYyZkdXJhdGlvbj0yMTYwMCZmLmF1ZGlvQ29kZWM9aGVhYWMmZi5hdWRpb1RyYWNrPWVuJTdDcHJvZ3JhbSZmLmF1ZGlvVHJhY2s9aXQlN0Nwcm9ncmFtJmYudmlkZW9Db2RlYz1hdmMmZi52aWRlb0R5bmFtaWNSYW5nZT1zZHImZi52aWRlb01heEhlaWdodD03MjAmZi52aWRlb01heFdpZHRoPTEyODAmaW5jbHVkZUFkc0FmdGVyPTIwMjYtMTItMTZUMjMlM0EwMCUzQTAwWiZyLm1hbmlmZXN0PWxpdmUlMkZ1c2UxJTJGMThmX0NpdzVOV1V5T1dKbU15MHdOVGt6TFRVMU9Ea3RZbVkyTXkweE16TTBOVFpsWkRBeU5HTXRkWE10WldGemRCSU5ZbTlzZEMxbmJHOHRjSEp2WkJvVEVoRndZV05yWVdkbGNpMXRjRFF0WTJWdVl3JTJGbWFpbi5tcGQmc3RhcnQ9MjAyNi0xMi0xNlQyMyUzQTAwJTNBMDBa&rtype=admo&CMCD=cid%3D%2295e29bf3-0593-5589-bf63-133456ed024c%22%2Cot%3Dm%2Csf%3Dd%2Csid%3D%227668628e-b081-4dcd-b7b2-806b6e612444%22
 #EXTINF:-1 tvg-id="frisbee.it" tvg-logo="https://i.postimg.cc/52s28jmH/frisbee.png",frisbee (Tvheadend Veneto)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-veneto1.zappr.stream/stream/channel/2b0650148b360663ddcf1404cb5bae68?profile=webtv-vp8-vorbis-webm
