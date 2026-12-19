@@ -602,10 +602,6 @@ https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3Ncnmx0w/Inter-24-7.png",Inter 24/7
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT3100001FT
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3Ncnmx0w/Inter-24-7.png",Inter 24/7 (Pluto TV)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://stitcher.pluto.tv/stitch/hls/channel/691c5bef3a369d8f40192e71/master.m3u8?deviceDNT=1&deviceType=web&deviceMake=web&deviceModel=web&appName=web&appVersion=1.0&deviceVersion=1.0
-
 #EXTINF:-1 tvg-id="Supertennis.it" tvg-logo="https://i.ibb.co/x6gWSQR/Supertennis.png",Supertennis
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
@@ -1135,10 +1131,6 @@ https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797714979/ei/
 #EXTINF:-1 tvg-id="Euronews.it" tvg-logo="https://i.ibb.co/xmtxhJ6/euronews.png",Euronews IN DIRETTA (Samsung TV Plus)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT2600009QD
-
-#EXTINF:-1 tvg-id="Euronews.it" tvg-logo="https://i.ibb.co/xmtxhJ6/euronews.png",Euronews (Pluto TV)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://stitcher.pluto.tv/stitch/hls/channel/61b86ea479a4390007c6d5fc/master.m3u8?deviceDNT=1&deviceType=web&deviceMake=web&deviceModel=web&appName=web&appVersion=1.0&deviceVersion=1.0
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/XJbBF4nt/Italia-136.png",Italia 136 (France 24)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
@@ -2377,17 +2369,9 @@ https://viamotionhsi.netplus.ch/live/eds/cnn/browser-dash/cnn.mpd
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-ITBD19000097D
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/g2JhG45q/CNN.png",CNN Headlines International (Pluto TV)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://stitcher.pluto.tv/stitch/hls/channel/66c45ba803e3b20008d8c294/master.m3u8?deviceDNT=1&deviceType=web&deviceMake=web&deviceModel=web&appName=web&appVersion=1.0&deviceVersion=1.0
-
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/4NpcdrL0/CBS-News.png",CBS News
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/4NpcdrL0/CBS-News.png",CBS News 24/7 (Pluto TV)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://stitcher.pluto.tv/stitch/hls/channel/6231ec4b62cd1f0007093c7b/master.m3u8?deviceDNT=1&deviceType=web&deviceMake=web&deviceModel=web&appName=web&appVersion=1.0&deviceVersion=1.0
-
 #EXTINF:-1 tvg-id="MSNBC.us" tvg-logo="https://i.postimg.cc/xC9xxvkc/MSNBC.png",MSNBC
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://41.205.93.154/MSNBC/index.m3u8
@@ -2430,10 +2414,6 @@ https://tvpass.org/live/FoxSports2/hd
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/FsK6g8xY/NFL-Network.png",NFL Channel (VPN)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/FsK6g8xY/NFL-Network.png",NFL Channel (Pluto TV)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://stitcher.pluto.tv/stitch/hls/channel/69690bb672db627531285928/master.m3u8?deviceDNT=1&deviceType=web&deviceMake=web&deviceModel=web&appName=web&appVersion=1.0&deviceVersion=1.0
-
 #EXTINF:-1 tvg-id="NFLNetwork.us" tvg-logo="https://i.postimg.cc/FsK6g8xY/NFL-Network.png",NFL Network (VPN)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvpass.org/live/NFLNetwork/hd
