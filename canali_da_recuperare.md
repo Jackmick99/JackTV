@@ -1,6 +1,6 @@
 # JackTV · Canali da recuperare
 
-Il 19 dicembre 2026 la pulizia ha portato la playlist da 849 a 536 flussi, esclusi i separatori geografici. I 313 collegamenti rimossi comprendevano 98 voci Tvheadend Veneto, 69 Tvheadend Sardegna e 146 VPN CH (73 per ciascuno dei due formati). Le altre voci VPN restano in lista.
+Il 19 dicembre 2026 la pulizia ha portato la playlist da 849 a 535 flussi, esclusi i separatori geografici. I 314 collegamenti rimossi comprendevano 98 voci Tvheadend Veneto, 69 Tvheadend Sardegna e 147 VPN CH (73 per ciascuno dei due formati e una voce senza formato). Le altre voci VPN restano in lista.
 
 [Consulta la playlist prima della pulizia](https://github.com/Jackmick99/JackTV/blob/79dea2760f4df3b5caebef03401cf7408af2ce6a/playlist.m3u) per ritrovare ordine, link, loghi e identificativi EPG.
 
@@ -45,7 +45,9 @@ Per queste voci sono stati rimossi tutti i 60 collegamenti. Le edizioni diverse 
 | Polonia | 4Fun Dance | Tvheadend Veneto | Da cercare |
 | Bulgaria | BNT 4 - BNT World | Tvheadend Veneto, VPN CH (entrambi) | Da cercare |
 
-## 52 canali rimasti con un solo collegamento
+## 53 canali rimasti con un solo collegamento
+
+Tve Europa (RTVE Play) è rimasto da solo dopo la rimozione della voce VPN CH senza formato. Va verificato separatamente dai 52 canali della prova iniziale.
 
 Prova del 19 dicembre 2026 dalla rete di verifica con User-Agent Dalvik Android 14. FFmpeg ha riprodotto cinque secondi di audio e video per 18 canali. Gli altri 34 richiedono un controllo dal player abituale. Tutti e 52 i collegamenti sono rimasti in playlist.
 
