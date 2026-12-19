@@ -1,6 +1,9 @@
 name: Refresh private Inter 24/7
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/update-inter-pluto.yml']
 permissions: {}
 concurrency:
   group: jacktv-private-inter
@@ -13,7 +16,7 @@ jobs:
     steps:
       - run: |
           python -m pip install playwright==1.62.0
-          python -m playwright install --with-deps chromium
+          google-chrome --version
       - name: Validate audio and video playlists and update private storage
         env:
           JACKTV_WORKER_URL: ${{ secrets.JACKTV_WORKER_URL }}
@@ -27,7 +30,7 @@ jobs:
           import time
           from urllib.parse import urlsplit, urljoin
           from urllib.request import build_opener, HTTPRedirectHandler, Request
-          from playwright.sync_api import sync_playwright
+          from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
 
           CHANNEL = "691c5bef3a369d8f40192e71"
           PLAYER = "https://app-philipsnovatek.pluto.tv/live-tv/watch/inter-247-it"
@@ -61,13 +64,42 @@ jobs:
 
           def refresh():
               with sync_playwright() as pw:
-                  browser = pw.chromium.launch(executable_path=os.getenv("CHROMIUM_PATH") or None)
+                  browser = pw.chromium.launch(channel="chrome")
                   page = browser.new_page()
-                  with page.expect_response(lambda r: r.status == 200 and valid(r.url)
-                                            and urlsplit(r.url).path.endswith("/master.m3u8"), timeout=50000) as event:
-                      page.goto(PLAYER, wait_until="domcontentloaded", timeout=45000)
-                  url = event.value.url
-                  page.wait_for_timeout(5000)
+                  signals = set()
+
+                  def watch(r):
+                      u = urlsplit(r.url)
+                      if not u.hostname or not u.hostname.endswith(".pluto.tv"):
+                          return
+                      if u.hostname == "boot.pluto.tv":
+                          signals.add("session HTTP " + str(r.status))
+                          try:
+                              code = r.json().get("session", {}).get("countryCode", "")
+                              if isinstance(code, str) and re.fullmatch("[A-Za-z]{2}", code):
+                                  signals.add("catalog " + code)
+                          except Exception:
+                              pass
+                      if u.path.endswith("/master.m3u8"):
+                          signals.add(("Inter" if CHANNEL in u.path else "other channel") + " HTTP " + str(r.status))
+                      if u.path.endswith(".mpd"):
+                          signals.add("DASH HTTP " + str(r.status))
+
+                  page.on("response", watch)
+                  for address in [PLAYER, "https://pluto.tv/it/live-tv/inter-247-it"]:
+                      try:
+                          with page.expect_response(lambda r: r.status == 200 and valid(r.url)
+                                                    and urlsplit(r.url).path.endswith("/master.m3u8"), timeout=60000) as event:
+                              response = page.goto(address, wait_until="domcontentloaded", timeout=45000)
+                              print("Player HTTP", response.status if response else "unknown", flush=True)
+                          url = event.value.url
+                          page.wait_for_timeout(5000)
+                          break
+                      except PlaywrightTimeout:
+                          print("Timeout:", sorted(signals), flush=True)
+                          signals.clear()
+                  else:
+                      sys.exit("Inter 24/7 unavailable from this runner. No update sent.")
                   browser.close()
               master = manifest(url)
               audio = re.search(r'#EXT-X-MEDIA:.*TYPE=AUDIO.*?URI="([^"]+)"', master)
