@@ -2384,6 +2384,9 @@ https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLan
 https://svt-live-channel.akamaized.net/l6/se/svt2/master-fmp4.m3u8?defaultSubLang=1&format=hls
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/330px-Flag_of_the_United_Kingdom_%283-5%29.svg.png",=== INGHILTERRA ===
 https://github.com/Jackmick99/video-mp4/raw/refs/heads/main/GB.mp4
+#EXTINF:-1 tvg-id="BBCOneYorkshire.uk" tvg-logo="https://i.postimg.cc/qqKBtwV6/bbc-one.png",BBC One (m3u8)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="BBCOneYorkshire.uk" tvg-logo="https://i.postimg.cc/qqKBtwV6/bbc-one.png",BBC One (m3u8 VPN)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_yorks/iptv_hd_abr_v1.m3u8
