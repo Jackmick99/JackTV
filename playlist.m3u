@@ -603,6 +603,7 @@ https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT3100001FT
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3Ncnmx0w/Inter-24-7.png",Inter 24/7 (Pluto TV)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://stitcher.pluto.tv/stitch/hls/channel/691c5bef3a369d8f40192e71/master.m3u8?deviceDNT=1&deviceType=web&deviceMake=web&deviceModel=web&appName=web&appVersion=1.0&deviceVersion=1.0
 
 #EXTINF:-1 tvg-id="Supertennis.it" tvg-logo="https://i.ibb.co/x6gWSQR/Supertennis.png",Supertennis
@@ -615,6 +616,7 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/4e11883391fd3815fe58fe5a7e
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/455f127fce20783c197c62d54091cd03?profile=webtv-vp8-vorbis-webm
 #EXTINF:-1 tvg-id="Supertennis.it" tvg-logo="https://i.ibb.co/x6gWSQR/Supertennis.png",SuperTennis (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT800003V4
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/x6gWSQR/Supertennis.png",Supertennis Plus 1
@@ -1131,9 +1133,11 @@ https://acb6ca89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheH
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797697887/ei/_1wma_OPMvmRsfIP9NPssAk/ip/3.42.157.30/id/pUcmpyynASM.4/itag/95/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D136/rqh/1/hls_chunk_host/rr15---sn-qja5m5-5g.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/siu/1/bui/AZIlyChrZDcSZZuRDkPDvkcsnYQakF6-Z5efKavaMJ37iQ8xqw95SYQ4UWNhR9BRoN51ti4yXQ/spc/nfZ8Zv9vb7j5S6pD_B0NVYYCNZSxArXtlNkl94qxOlmWEGLVm9bxFKoONTLUEiLz2PhYn8DA_VqY/vprv/1/ns/KtEwXj7s1yS0PA5JWfJ6Xaob/reg/0/playlist_type/DVR/met/1797676289,/mh/6F/mm/44/mn/sn-qja5m5-5g/ms/lva/mv/u/mvi/15/pl/17/rms/lva,lva/dover/11/pacing/0/epbp/1/rwd/1/keepalive/yes/fexp/51565115,52227522/n/wX00n5HTtfFJEQ/mt/1797675875/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,siu,bui,spc,vprv,ns,reg,playlist_type/sig/AE0s2JYwRQIhALjrlrh8cQDRt0rTu3VlLNoLyEbtU9smIov-8VFdMGJLAiBkEmOg8Z31tPtyj-i6aO5nkR7mJz7Joob3cqNtwt6RYw%3D%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhAPxHXZfAFlJcSzV3YzH1GnSrnxQ1r-mTvGfmZ9w5gd_BAiEAwmlrDUDy7hybO6KUg-9SXxXG5jxmAAC-90Q6gkIAsgU%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="Euronews.it" tvg-logo="https://i.ibb.co/xmtxhJ6/euronews.png",Euronews IN DIRETTA (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT2600009QD
 
 #EXTINF:-1 tvg-id="Euronews.it" tvg-logo="https://i.ibb.co/xmtxhJ6/euronews.png",Euronews (Pluto TV)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://stitcher.pluto.tv/stitch/hls/channel/61b86ea479a4390007c6d5fc/master.m3u8?deviceDNT=1&deviceType=web&deviceMake=web&deviceModel=web&appName=web&appVersion=1.0&deviceVersion=1.0
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/XJbBF4nt/Italia-136.png",Italia 136 (France 24)
@@ -1341,6 +1345,7 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/8a11b6d76497de91d78aa11872
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/22d4d146f4aaf5d89b10195bc4d70a8d?profile=webtv-vp8-vorbis-webm
 #EXTINF:-1 tvg-id="RTL1025.it" tvg-logo="https://i.ibb.co/7Cfw1Mn/rtl.png",RTL 102.5 (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT3000010NB
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/7Cfw1Mn/rtl.png",RTL 102.5 Social Tv
@@ -1356,6 +1361,7 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/7aa51e2f5d1a908a8b8197db8c
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/dae1dc2ab40146fd6b88e059ab2fd8e0?profile=webtv-vp8-vorbis-webm
 #EXTINF:-1 tvg-id="RadioFreccia.it" tvg-logo="https://i.ibb.co/QcPNgvC/freccia.png",RTL 102.5 Radio Freccia (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT300001586
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/HV5sVxK/zeta.png",Radio Zeta
@@ -1368,12 +1374,14 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/13ff887e7c9dc73d4d44231919
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/766184be537798c0d1e75f6200e44c3a?profile=webtv-vp8-vorbis-webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/HV5sVxK/zeta.png",RTL 102.5 Radio Zeta (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT3000016RH
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/0yLbnGGY/Rtl-disco.png",RTL Disco
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdnr7-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0Fb4R3k82b5Z/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/0yLbnGGY/Rtl-disco.png",RTL 102.5 DISCO (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT3000014RV
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/xd3nmL6M/Rtl-traffic.png",RTL Traffic
@@ -1389,12 +1397,14 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/0dafd9deaccd4d3bce5437a8ba
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/592eac730532e95ea1826e99db8d6de8?profile=webtv-vp8-vorbis-webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/G287qyY0/rtl-caliente.png",RTL 102.5 Caliente (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT30000132N
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Phy2nSB/rtl-best.png",RTL Best
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/playlist_video.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Phy2nSB/rtl-best.png",RTL 102.5 BEST (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT3000012PW
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Dk1gnCh/rtl-napule.png",RTL Napulè
@@ -1449,6 +1459,7 @@ https://radioitalia-samsungitaly.amagi.tv/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-veneto1.zappr.stream/stream/channel/83ba599bbc6b26193ceda2ca9e55e230?profile=webtv-vp8-vorbis-webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/FRPfjMTy/Radio-italia-live.png",Radio Italia Live (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-ITBA2200008IM
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/GF6HpyS/capital.png",Capital Tv
@@ -1542,6 +1553,7 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/a7c8fc8e1aea377a579feb9340
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/071e79a7e8c0b4b4d2a2bf8c8825bd10?profile=webtv-vp8-vorbis-webm
 #EXTINF:-1 tvg-id="Sportitalia.it" tvg-logo="https://www.capitaladv.eu/wp-content/uploads/2020/07/LOGO-SPORTITALIA-PLUS-HD_2-1.png",Sportitalia (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT1000002TG
 
 #EXTINF:-1 tvg-id="SISolocalcio.it" tvg-logo="https://i.ibb.co/GPtspH2/si-calcio.png",SI Solocalcio
@@ -1551,6 +1563,7 @@ https://origin-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-veneto1.zappr.stream/stream/channel/0e71612227cbb2f1fc128862c9de0f71?profile=webtv-vp8-vorbis-webm
 #EXTINF:-1 tvg-id="SISolocalcio.it" tvg-logo="https://i.ibb.co/GPtspH2/si-calcio.png",Solocalcio (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-ITBC4700002CO
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Top-calcio-24.png",Top Calcio 24 (Youtube)
@@ -1581,6 +1594,7 @@ https://ed04.top-ix.org/avtvlive/videonovara/streaming/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://www.dailymotion.com/cdn/live/video/x91c8ww.m3u8?sec=D9OwEfHs-e7O6pQ-qlnROg
 #EXTINF:-1 tvg-id="ClassCNBC.it" tvg-logo="https://i.ibb.co/KN3KpLL/msnbc.png",Class CNBC (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT2700002ZN
 
 #EXTINF:-1 tvg-id="ClassTvModa.it" tvg-logo="https://i.postimg.cc/7YbLS9xb/Class-Tv-Moda.png",Class Tv Moda
@@ -1590,6 +1604,7 @@ https://www.dailymotion.com/cdn/live/video/x98rt88.m3u8?sec=3FZxZQeceI08NWbQwAxA
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-veneto1.zappr.stream/stream/channel/6901268b86283c2091e55bb2c81aab0d?profile=webtv-vp8-vorbis-webm
 #EXTINF:-1 tvg-id="ClassTvModa.it" tvg-logo="https://i.postimg.cc/7YbLS9xb/Class-Tv-Moda.png",Class TV Moda (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT500010AQ
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/zGgKF8JL/Up-Tv.png",Up Tv
@@ -1599,6 +1614,7 @@ https://www.dailymotion.com/cdn/live/video/x8u05e4.m3u8?sec=WpDBDJZBHKQAodqf2F5q
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/w48Cfv2/giornale-radio.png",Giornale Radio TV (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-ITBB5000002N0
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/BPxfpFm/radio-24.png",Radio 24
@@ -1653,6 +1669,7 @@ https://58d921499d3d3.streamlock.net/RPZ/livestream/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://www.bloomberg.com/media-manifest/streams/eu.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/b7v4NGw/bloomberg.png",Bloomberg TV+ (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-ITBA3300025F5
 
 #EXTINF:-1 tvg-id="TRMH24.it" tvg-logo="https://i.ibb.co/LDT8qd5K/TRM-h24.png",TRM H24
@@ -1811,6 +1828,7 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/7aaa6c326845e9c2e9f811cce3
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3wwch5st/France-24.png",FRANCE 24 FAST (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-ITBD1100002WX
 
 #EXTINF:-1 tvg-id="France24Spanish.fr" tvg-logo="https://i.postimg.cc/3wwch5st/France-24.png",France 24 Spanish
@@ -1929,6 +1947,7 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/b4e4e071c98ef56a97a710cd46
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/G3TShxN6/tv5monde.png",TV5 Monde Info (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT18000033C
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/330px-Flag_of_Spain.svg.png",=== SPAGNA ===
@@ -2307,6 +2326,7 @@ https://viamotionhsi.netplus.ch/live/eds/skynews/browser-HLS8/skynews.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://viamotionhsi.netplus.ch/live/eds/skynews/browser-dash/skynews.mpd
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/zGDSmd81/Sky-news.png",Sky News International (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT3400003D6
 
 #EXTINF:-1 tvg-id="ITV2.uk" tvg-logo="https://i.postimg.cc/j5Zj8FYG/ITV-2.png",ITV 2 (m3u8/VPN CH)
@@ -2354,15 +2374,18 @@ https://viamotionhsi.netplus.ch/live/eds/cnn/browser-HLS8/cnn.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://viamotionhsi.netplus.ch/live/eds/cnn/browser-dash/cnn.mpd
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/g2JhG45q/CNN.png",CNN Headlines International (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-ITBD19000097D
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/g2JhG45q/CNN.png",CNN Headlines International (Pluto TV)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://stitcher.pluto.tv/stitch/hls/channel/66c45ba803e3b20008d8c294/master.m3u8?deviceDNT=1&deviceType=web&deviceMake=web&deviceModel=web&appName=web&appVersion=1.0&deviceVersion=1.0
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/4NpcdrL0/CBS-News.png",CBS News
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/4NpcdrL0/CBS-News.png",CBS News 24/7 (Pluto TV)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://stitcher.pluto.tv/stitch/hls/channel/6231ec4b62cd1f0007093c7b/master.m3u8?deviceDNT=1&deviceType=web&deviceMake=web&deviceModel=web&appName=web&appVersion=1.0&deviceVersion=1.0
 
 #EXTINF:-1 tvg-id="MSNBC.us" tvg-logo="https://i.postimg.cc/xC9xxvkc/MSNBC.png",MSNBC
@@ -2408,6 +2431,7 @@ https://tvpass.org/live/FoxSports2/hd
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/FsK6g8xY/NFL-Network.png",NFL Channel (Pluto TV)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://stitcher.pluto.tv/stitch/hls/channel/69690bb672db627531285928/master.m3u8?deviceDNT=1&deviceType=web&deviceMake=web&deviceModel=web&appName=web&appVersion=1.0&deviceVersion=1.0
 
 #EXTINF:-1 tvg-id="NFLNetwork.us" tvg-logo="https://i.postimg.cc/FsK6g8xY/NFL-Network.png",NFL Network (VPN)
