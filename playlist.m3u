@@ -4,13 +4,13 @@ https://github.com/Jackmick99/video-mp4/raw/refs/heads/main/IT.mp4
 #EXTINF:-1 tvg-id="Rai1.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/330px-Rai_1_-_Logo_2016.svg.png",Rai 1 (Rai Play)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803&output=7&forceUserAgent=raiplayappletv
-#EXTINF:-1 tvg-id="Rai1.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/330px-Rai_1_-_Logo_2016.svg.png",Rai 1 (m3u8)
+#EXTINF:-1 tvg-id="Rai1.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/330px-Rai_1_-_Logo_2016.svg.png",Rai 1 (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raiuno3-live.akamaized.net/hls/live/2017910/raiuno3/raiuno3/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai1.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/330px-Rai_1_-_Logo_2016.svg.png",Rai 1 (Greenarw 1)
+#EXTINF:-1 tvg-id="Rai1.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/330px-Rai_1_-_Logo_2016.svg.png",Rai 1 (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://team-tv.co:81/rai1/index.m3u8
-#EXTINF:-1 tvg-id="Rai1.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/330px-Rai_1_-_Logo_2016.svg.png",Rai 1 (Greenarw 2)
+#EXTINF:-1 tvg-id="Rai1.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/330px-Rai_1_-_Logo_2016.svg.png",Rai 1 (m3u8 3)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai1.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/330px-Rai_1_-_Logo_2016.svg.png",Rai 1 (mpd)
@@ -45,10 +45,10 @@ https://raievent10-dash-live.akamaized.net/dash/live/664000/raievent10/manifest.
 #EXTINF:-1 tvg-id="Rai2.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/330px-Rai_2_-_Logo_2016.svg.png",Rai 2 (Rai Play)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=7&forceUserAgent=raiplayappletv
-#EXTINF:-1 tvg-id="Rai2.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/330px-Rai_2_-_Logo_2016.svg.png",Rai 2 (m3u8)
+#EXTINF:-1 tvg-id="Rai2.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/330px-Rai_2_-_Logo_2016.svg.png",Rai 2 (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raidue3-live.akamaized.net/hls/live/2017983/raidue3/raidue3/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai2.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/330px-Rai_2_-_Logo_2016.svg.png",Rai 2 (Greenarw)
+#EXTINF:-1 tvg-id="Rai2.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/330px-Rai_2_-_Logo_2016.svg.png",Rai 2 (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://team-tv.co:81/rai2/index.m3u8
 #EXTINF:-1 tvg-id="Rai2.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/330px-Rai_2_-_Logo_2016.svg.png",Rai 2 (mpd 1)
@@ -81,10 +81,10 @@ https://viamotionhsi.netplus.ch/live/eds/rai2/browser-dash/rai2.mpd
 #EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/330px-Rai_3_-_Logo_2016.svg.png",Rai 3 (Rai Play)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709&output=7&forceUserAgent=raiplayappletv
-#EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/330px-Rai_3_-_Logo_2016.svg.png",Rai 3 (m3u8)
+#EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/330px-Rai_3_-_Logo_2016.svg.png",Rai 3 (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raitre3-live.akamaized.net/hls/live/2018002/raitre3/raitre3/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/330px-Rai_3_-_Logo_2016.svg.png",Rai 3 (Greenarw)
+#EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/330px-Rai_3_-_Logo_2016.svg.png",Rai 3 (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://team-tv.co:81/rai3/index.m3u8
 #EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/330px-Rai_3_-_Logo_2016.svg.png",Rai 3 (mpd 1)
@@ -114,10 +114,10 @@ https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8
 #EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/330px-Rai_3_-_Logo_2016.svg.png",Rai 3 (SK)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://dash4.antik.sk/live/test_rai_tre_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/330px-Rai_3_-_Logo_2016.svg.png",Rai 3 Alto Adige
+#EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/330px-Rai_3_-_Logo_2016.svg.png",Rai 3 Alto Adige (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/330px-Rai_3_-_Logo_2016.svg.png",Rai 3 Alto Adige (Greenarw)
+#EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/330px-Rai_3_-_Logo_2016.svg.png",Rai 3 Alto Adige (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/330px-Rai_3_-_Logo_2016.svg.png",Rai 3 Veneto
@@ -156,10 +156,10 @@ https://smrtvlive.b-cdn.net/bcdn_token=kG8WikTxpidpxKsA3J-pVfwq6j5uO12lZrNXsqPO-
 #EXTINF:-1 tvg-id="RTVSanMarino.it" tvg-logo="https://www.litaliaindigitale.it/wp-content/uploads/2026/08/RTV-550-SAN-MARINO.png",RTV San Marino (Tvheadend Veneto)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-veneto1.zappr.stream/stream/channel/87f4f74b20d45931d6a071e5672c792e?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="Canale5.it" tvg-logo="https://i.ibb.co/7JYLQkN/Senza-titolo-2.png",Canale 5 (m3u8)
+#EXTINF:-1 tvg-id="Canale5.it" tvg-logo="https://i.ibb.co/7JYLQkN/Senza-titolo-2.png",Canale 5 (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live02-seg.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="Canale5.it" tvg-logo="https://i.ibb.co/7JYLQkN/Senza-titolo-2.png",Canale 5 (Greenarw)
+#EXTINF:-1 tvg-id="Canale5.it" tvg-logo="https://i.ibb.co/7JYLQkN/Senza-titolo-2.png",Canale 5 (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Canale5.it" tvg-logo="https://i.ibb.co/7JYLQkN/Senza-titolo-2.png",Canale 5 (mpd 1)
@@ -258,10 +258,10 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/5f7e81ffa20c634e2eaa631663
 #EXTINF:-1 tvg-id="20Mediaset.it" tvg-logo="https://i.ibb.co/hRvf3dZ/20-mediaset.png",20 Mediaset (Tvheadend Sardegna)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/c9adef12af3219cf3b32de66fc846e48?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="La7.it" tvg-logo="https://i.ibb.co/nmRntCm/la7.png",La7 (m3u8)
+#EXTINF:-1 tvg-id="La7.it" tvg-logo="https://i.ibb.co/nmRntCm/la7.png",La7 (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://d1chghleocc9sm.cloudfront.net/Live.m3u8
-#EXTINF:-1 tvg-id="La7.it" tvg-logo="https://i.ibb.co/nmRntCm/la7.png",La7 (Greenarw)
+#EXTINF:-1 tvg-id="La7.it" tvg-logo="https://i.ibb.co/nmRntCm/la7.png",La7 (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
 #EXTINF:-1 tvg-id="La7.it" tvg-logo="https://i.ibb.co/nmRntCm/la7.png",La7 (mpd)
@@ -288,7 +288,7 @@ https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7FEED01/DASH/Live.mpd
 #EXTINF:-1 tvg-id="La7Cinema.it" tvg-logo="https://i.postimg.cc/8PQprYJ3/la7cinema.png",La7Cinema (mpd)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7D/DASH/Live.mpd
-#EXTINF:-1 tvg-id="La7Cinema.it" tvg-logo="https://i.postimg.cc/8PQprYJ3/la7cinema.png",La7Cinema (Greenarw)
+#EXTINF:-1 tvg-id="La7Cinema.it" tvg-logo="https://i.postimg.cc/8PQprYJ3/la7cinema.png",La7Cinema (m3u8)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://102.129.186.182:81/la7d/index.m3u8
 #EXTINF:-1 tvg-id="La7Cinema.it" tvg-logo="https://i.postimg.cc/8PQprYJ3/la7cinema.png",La7Cinema (Tvheadend Veneto)
@@ -303,10 +303,10 @@ https://viamotionhsi.netplus.ch/live/eds/la7d/browser-HLS8/la7d.m3u8
 #EXTINF:-1 tvg-id="La7Cinema.it" tvg-logo="https://i.postimg.cc/8PQprYJ3/la7cinema.png",La7Cinema (mpd/VPN CH)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://viamotionhsi.netplus.ch/live/eds/la7d/browser-dash/la7d.mpd
-#EXTINF:-1 tvg-id="Tv8.it" tvg-logo="https://i.ibb.co/Z82BjgM/Senza-titolo-1.png",Tv8
+#EXTINF:-1 tvg-id="Tv8.it" tvg-logo="https://i.ibb.co/Z82BjgM/Senza-titolo-1.png",Tv8 (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11223/tv8web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556&CMCD=cid%3D1%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22d08319ef-c1cf-4c62-aeaa-114fe98a7af0%22%2Csu
-#EXTINF:-1 tvg-id="Tv8.it" tvg-logo="https://i.ibb.co/Z82BjgM/Senza-titolo-1.png",Tv8 (Greenarw)
+#EXTINF:-1 tvg-id="Tv8.it" tvg-logo="https://i.ibb.co/Z82BjgM/Senza-titolo-1.png",Tv8 (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://102.129.186.182:81/tv8/index.m3u8
 #EXTINF:-1 tvg-id="Tv8.it" tvg-logo="https://i.ibb.co/Z82BjgM/Senza-titolo-1.png",Tv8 (mpd)
@@ -377,16 +377,16 @@ https://tv.radiobussola.it/hls/rb24/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/3fgzLkp/wow.png",Radio WoW
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://str38.fluid.stream/RadioWOW/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/ZLbsQ9w/Senza-titolo-1.png",Company TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/ZLbsQ9w/Senza-titolo-1.png",Company TV (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://5929b138b139d.streamlock.net/CompanyTV/livestream_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/ZLbsQ9w/Senza-titolo-1.png",Company TV (Greenarw)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/ZLbsQ9w/Senza-titolo-1.png",Company TV (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/mcVnvsn/m2o.png",m2o
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/mcVnvsn/m2o.png",m2o (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdnr16-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/mcVnvsn/m2o.png",m2o (Greenarw)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/mcVnvsn/m2o.png",m2o (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/ySMjjC0/piterpan.png",Piterpan
@@ -395,10 +395,10 @@ https://58d921499d3d3.streamlock.net/RadioPiterpanTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai4.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Rai_4_-_Logo_2016.svg/330px-Rai_4_-_Logo_2016.svg.png",Rai 4 (Rai Play)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746966&output=7&forceUserAgent=raiplayappletv
-#EXTINF:-1 tvg-id="Rai4.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Rai_4_-_Logo_2016.svg/330px-Rai_4_-_Logo_2016.svg.png",Rai 4 (m3u8)
+#EXTINF:-1 tvg-id="Rai4.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Rai_4_-_Logo_2016.svg/330px-Rai_4_-_Logo_2016.svg.png",Rai 4 (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raiquattro3-live.akamaized.net/hls/live/2018003/raiquattro3/raiquattro3/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai4.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Rai_4_-_Logo_2016.svg/330px-Rai_4_-_Logo_2016.svg.png",Rai 4 (Greenarw)
+#EXTINF:-1 tvg-id="Rai4.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Rai_4_-_Logo_2016.svg/330px-Rai_4_-_Logo_2016.svg.png",Rai 4 (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://team-tv.co:81/rai4/index.m3u8
 #EXTINF:-1 tvg-id="Rai4.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Rai_4_-_Logo_2016.svg/330px-Rai_4_-_Logo_2016.svg.png",Rai 4 (mpd 1)
@@ -440,10 +440,10 @@ https://tvheadend-sardegna1.zappr.stream/stream/channel/ee370e61ac743c06d5a97a7e
 #EXTINF:-1 tvg-id="RaiMovie.it" tvg-logo="https://i.ibb.co/PxVKTpR/Senza-titolo-2.png",Rai Movie (Rai Play)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747002&output=7&forceUserAgent=raiplayappletv
-#EXTINF:-1 tvg-id="RaiMovie.it" tvg-logo="https://i.ibb.co/PxVKTpR/Senza-titolo-2.png",Rai Movie (m3u8)
+#EXTINF:-1 tvg-id="RaiMovie.it" tvg-logo="https://i.ibb.co/PxVKTpR/Senza-titolo-2.png",Rai Movie (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raimovie3-live.akamaized.net/hls/live/2018010/raimovie3/raimovie3/playlist.m3u8
-#EXTINF:-1 tvg-id="RaiMovie.it" tvg-logo="https://i.ibb.co/PxVKTpR/Senza-titolo-2.png",Rai Movie (Greenarw)
+#EXTINF:-1 tvg-id="RaiMovie.it" tvg-logo="https://i.ibb.co/PxVKTpR/Senza-titolo-2.png",Rai Movie (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://team-tv.co:81/raimovie/index.m3u8
 #EXTINF:-1 tvg-id="RaiMovie.it" tvg-logo="https://i.ibb.co/PxVKTpR/Senza-titolo-2.png",Rai Movie (mpd 1)
@@ -599,7 +599,7 @@ https://viamotionhsi.netplus.ch/live/eds/raiscuola/browser-dash/raiscuola.mpd
 #EXTINF:-1 tvg-id="RaiStoria.it" tvg-logo="https://i.ibb.co/VwnyBsw/Senza-titolo-4.png",Rai Storia (Rai Play)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990&output=7&forceUserAgent=raiplayappletv
-#EXTINF:-1 tvg-id="RaiStoria.it" tvg-logo="https://i.ibb.co/VwnyBsw/Senza-titolo-4.png",Rai Storia (Greenarw)
+#EXTINF:-1 tvg-id="RaiStoria.it" tvg-logo="https://i.ibb.co/VwnyBsw/Senza-titolo-4.png",Rai Storia (m3u8)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://team-tv.co:81/raistoria/index.m3u8
 #EXTINF:-1 tvg-id="RaiStoria.it" tvg-logo="https://i.ibb.co/VwnyBsw/Senza-titolo-4.png",Rai Storia (mpd 1)
@@ -632,10 +632,10 @@ https://visualradiodue3-live.akamaized.net/hls/live/2034078/visualradiodue3/visu
 #EXTINF:-1 tvg-id="RaiRadio2.it" tvg-logo="https://i.ibb.co/QJCYt75/radio-2.png",Rai Radio 2 (Tvheadend Veneto)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-veneto1.zappr.stream/stream/channel/8c182e0cd42679a797bd19b361df4eaa?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="UninettunoUniversityTv.it" tvg-logo="https://i.postimg.cc/ZnmRsYWN/Uninettuno-Tv.png",Uninettuno University Tv
+#EXTINF:-1 tvg-id="UninettunoUniversityTv.it" tvg-logo="https://i.postimg.cc/ZnmRsYWN/Uninettuno-Tv.png",Uninettuno University Tv (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://stream6-rai-it.akamaized.net/live/uninettuno/chunklist.m3u8
-#EXTINF:-1 tvg-id="UninettunoUniversityTv.it" tvg-logo="https://i.postimg.cc/ZnmRsYWN/Uninettuno-Tv.png",Uninettuno University Tv (Greenarw)
+#EXTINF:-1 tvg-id="UninettunoUniversityTv.it" tvg-logo="https://i.postimg.cc/ZnmRsYWN/Uninettuno-Tv.png",Uninettuno University Tv (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
 #EXTINF:-1 tvg-id="UninettunoUniversityTv.it" tvg-logo="https://i.postimg.cc/ZnmRsYWN/Uninettuno-Tv.png",Uninettuno University Tv (Tvheadend Veneto)
@@ -765,10 +765,10 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-b9/b9-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mediaset_Infinity_logo_%282023%29.svg/960px-Mediaset_Infinity_logo_%282023%29.svg.png",GF Un'ora fa... (mpd)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live03-col.msf.cdn.mediaset.net/live/ch-b9/b9-clr.isml/manifest.mpd
-#EXTINF:-1 tvg-id="MediasetExtra.it" tvg-logo="https://i.ibb.co/WHPz4yh/Senza-titolo-1.png",Mediaset Extra (m3u8)
+#EXTINF:-1 tvg-id="MediasetExtra.it" tvg-logo="https://i.ibb.co/WHPz4yh/Senza-titolo-1.png",Mediaset Extra (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live02-seg.msf.cdn.mediaset.net/live/ch-kq/kq-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="MediasetExtra.it" tvg-logo="https://i.ibb.co/WHPz4yh/Senza-titolo-1.png",Mediaset Extra (Greenarw)
+#EXTINF:-1 tvg-id="MediasetExtra.it" tvg-logo="https://i.ibb.co/WHPz4yh/Senza-titolo-1.png",Mediaset Extra (m3u8 2)
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1 (+PVR; Samsung; SmartTV2025; Tizen 4.0)
 #EXTVLCOPT:http-referrer=https://www.raiplay.it/
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_extra/live.livx/playlist.m3u8
@@ -1031,10 +1031,10 @@ https://stream12.xdevel.com/video0s975885-2349/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="RadioNorba.it" tvg-logo="https://i.ibb.co/mB9fByw/radionorba.png",Radio Norba (Tvheadend Veneto)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-veneto1.zappr.stream/stream/channel/6365a64e44e0f9c1a8460557d32f3cd7?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="RealTime.it" tvg-logo="https://i.postimg.cc/NFCshzPg/Real-Time.png",Real Time
+#EXTINF:-1 tvg-id="RealTime.it" tvg-logo="https://i.postimg.cc/NFCshzPg/Real-Time.png",Real Time (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="RealTime.it" tvg-logo="https://i.postimg.cc/NFCshzPg/Real-Time.png",Real Time (Greenarw)
+#EXTINF:-1 tvg-id="RealTime.it" tvg-logo="https://i.postimg.cc/NFCshzPg/Real-Time.png",Real Time (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://102.129.186.182:81/realtime/index.m3u8
 #EXTINF:-1 tvg-id="RealTime.it" tvg-logo="https://i.postimg.cc/NFCshzPg/Real-Time.png",Real Time (mpd)
@@ -1049,10 +1049,10 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/f3c495fbcc67396cb2934b506e
 #EXTINF:-1 tvg-id="RealTime.it" tvg-logo="https://i.postimg.cc/NFCshzPg/Real-Time.png",Real Time (Tvheadend Sardegna)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/ac66880aff741999f97c48efe4f6cbfb?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="DMAX.it" tvg-logo="https://i.postimg.cc/t4Q01b6K/DMAX.png",DMAX
+#EXTINF:-1 tvg-id="DMAX.it" tvg-logo="https://i.postimg.cc/t4Q01b6K/DMAX.png",DMAX (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="DMAX.it" tvg-logo="https://i.postimg.cc/t4Q01b6K/DMAX.png",DMAX (Greenarw)
+#EXTINF:-1 tvg-id="DMAX.it" tvg-logo="https://i.postimg.cc/t4Q01b6K/DMAX.png",DMAX (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://102.129.186.182:81/dmax/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.it" tvg-logo="https://i.postimg.cc/t4Q01b6K/DMAX.png",DMAX (mpd)
@@ -1073,10 +1073,10 @@ https://viamotionhsi.netplus.ch/live/eds/dmaxitalia/browser-HLS8/dmaxitalia.m3u8
 #EXTINF:-1 tvg-id="DMAX.it" tvg-logo="https://i.postimg.cc/t4Q01b6K/DMAX.png",DMAX (mpd/VPN CH)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://viamotionhsi.netplus.ch/live/eds/dmaxitalia/browser-dash/dmaxitalia.mpd
-#EXTINF:-1 tvg-id="Discovery.it" tvg-logo="https://i.postimg.cc/9QRYzc0c/Discovery.png",Discovery
+#EXTINF:-1 tvg-id="Discovery.it" tvg-logo="https://i.postimg.cc/9QRYzc0c/Discovery.png",Discovery (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="Discovery.it" tvg-logo="https://i.postimg.cc/9QRYzc0c/Discovery.png",Discovery (Greenarw)
+#EXTINF:-1 tvg-id="Discovery.it" tvg-logo="https://i.postimg.cc/9QRYzc0c/Discovery.png",Discovery (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://102.129.186.182:81/discovery/index.m3u8
 #EXTINF:-1 tvg-id="Discovery.it" tvg-logo="https://i.postimg.cc/9QRYzc0c/Discovery.png",Discovery (Tvheadend Veneto)
@@ -1141,10 +1141,10 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/c593ef858055440c26f6e9e073
 #EXTINF:-1 tvg-id="DiscoveryTurbo.it" tvg-logo="https://i.postimg.cc/rs9SQPFn/Discovery-Turbo.png",Discovery Turbo (Tvheadend Sardegna)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/1db8adc5d9eee703bc09d37b972443f9?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="Super!.it" tvg-logo="https://i.postimg.cc/vZsMLBp0/Super.png",Super!
+#EXTINF:-1 tvg-id="Super!.it" tvg-logo="https://i.postimg.cc/vZsMLBp0/Super.png",Super! (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="Super!.it" tvg-logo="https://i.postimg.cc/vZsMLBp0/Super.png",Super! (Greenarw)
+#EXTINF:-1 tvg-id="Super!.it" tvg-logo="https://i.postimg.cc/vZsMLBp0/Super.png",Super! (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="Super!.it" tvg-logo="https://i.postimg.cc/vZsMLBp0/Super.png",Super! (Tvheadend Veneto)
@@ -1361,10 +1361,10 @@ https://59d7d6f47d7fc.streamlock.net/televenezia/televenezia.stream/playlist.m3u
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/gWWqcRd/televenezia.png",Televenezia (Tvheadend Veneto)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-veneto1.zappr.stream/stream/channel/330e33e3a91af0cb6be0189f90d04a2c?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="TVAVicenza.it" tvg-logo="https://i.ibb.co/sJVDXdf/tva.png",TVA Vicenza (m3u8)
+#EXTINF:-1 tvg-id="TVAVicenza.it" tvg-logo="https://i.ibb.co/sJVDXdf/tva.png",TVA Vicenza (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://fms.telemar.it:1936/live/diretta_1/playlist.m3u8
-#EXTINF:-1 tvg-id="TVAVicenza.it" tvg-logo="https://i.ibb.co/sJVDXdf/tva.png",TVA Vicenza (Greenarw)
+#EXTINF:-1 tvg-id="TVAVicenza.it" tvg-logo="https://i.ibb.co/sJVDXdf/tva.png",TVA Vicenza (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://fms.tvavicenza.it:1935/live/diretta_1/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAVicenza.it" tvg-logo="https://i.ibb.co/sJVDXdf/tva.png",TVA Vicenza (mpd)
@@ -1373,10 +1373,10 @@ https://fms.telemar.it:1936/live/diretta_1/manifest.mpd
 #EXTINF:-1 tvg-id="TVAVicenza.it" tvg-logo="https://i.ibb.co/sJVDXdf/tva.png",TVA Vicenza (Tvheadend Veneto)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-veneto1.zappr.stream/stream/channel/ee858c4da59be50e5f5b1c1822e654d8?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="Telechiara.it" tvg-logo="https://i.ibb.co/8NHsj18/tele-chiara.png",Telechiara
+#EXTINF:-1 tvg-id="Telechiara.it" tvg-logo="https://i.ibb.co/8NHsj18/tele-chiara.png",Telechiara (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://fms.telemar.it:1936/telechiara/diretta/playlist.m3u8
-#EXTINF:-1 tvg-id="Telechiara.it" tvg-logo="https://i.ibb.co/8NHsj18/tele-chiara.png",Telechiara (Greenarw)
+#EXTINF:-1 tvg-id="Telechiara.it" tvg-logo="https://i.ibb.co/8NHsj18/tele-chiara.png",Telechiara (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://fms.tvavicenza.it:1935/telechiara/diretta/playlist.m3u8
 #EXTINF:-1 tvg-id="Telechiara.it" tvg-logo="https://i.ibb.co/8NHsj18/tele-chiara.png",Telechiara (Tvheadend Veneto)
@@ -1394,10 +1394,10 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/3da7504f49852d8faeecc2acc0
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/j3DR1Zh/radio-padova.png",Radio Padova
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://58d921499d3d3.streamlock.net/RadioPadova/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="RTL1025.it" tvg-logo="https://i.ibb.co/7Cfw1Mn/rtl.png",RTL 102.5
+#EXTINF:-1 tvg-id="RTL1025.it" tvg-logo="https://i.ibb.co/7Cfw1Mn/rtl.png",RTL 102.5 (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist.m3u8
-#EXTINF:-1 tvg-id="RTL1025.it" tvg-logo="https://i.ibb.co/7Cfw1Mn/rtl.png",RTL 102.5 (Greenarw)
+#EXTINF:-1 tvg-id="RTL1025.it" tvg-logo="https://i.ibb.co/7Cfw1Mn/rtl.png",RTL 102.5 (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_video.m3u8
 #EXTINF:-1 tvg-id="RTL1025.it" tvg-logo="https://i.ibb.co/7Cfw1Mn/rtl.png",RTL 102.5 (Tvheadend Veneto)
@@ -1413,10 +1413,10 @@ https://jmp2.uk/stvp-IT3000010NB
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/7Cfw1Mn/rtl.png",RTL 102.5 Social Tv
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S82929343/cAcsSu4Wecc5/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioFreccia.it" tvg-logo="https://i.ibb.co/QcPNgvC/freccia.png",Radio Freccia
+#EXTINF:-1 tvg-id="RadioFreccia.it" tvg-logo="https://i.ibb.co/QcPNgvC/freccia.png",Radio Freccia (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioFreccia.it" tvg-logo="https://i.ibb.co/QcPNgvC/freccia.png",Radio Freccia (Greenarw)
+#EXTINF:-1 tvg-id="RadioFreccia.it" tvg-logo="https://i.ibb.co/QcPNgvC/freccia.png",Radio Freccia (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
 #EXTINF:-1 tvg-id="RadioFreccia.it" tvg-logo="https://i.ibb.co/QcPNgvC/freccia.png",Radio Freccia (Tvheadend Veneto)
@@ -1429,10 +1429,10 @@ https://tvheadend-sardegna1.zappr.stream/stream/channel/dae1dc2ab40146fd6b88e059
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT300001586
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/HV5sVxK/zeta.png",Radio Zeta
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/HV5sVxK/zeta.png",Radio Zeta (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/HV5sVxK/zeta.png",Radio Zeta (Greenarw)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/HV5sVxK/zeta.png",Radio Zeta (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/HV5sVxK/zeta.png",Radio Zeta (Tvheadend Veneto)
@@ -1445,26 +1445,26 @@ https://tvheadend-sardegna1.zappr.stream/stream/channel/766184be537798c0d1e75f62
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT3000016RH
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/0yLbnGGY/Rtl-disco.png",RTL Disco
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/0yLbnGGY/Rtl-disco.png",RTL Disco (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdnr7-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0Fb4R3k82b5Z/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/0yLbnGGY/Rtl-disco.png",RTL Disco (Greenarw)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/0yLbnGGY/Rtl-disco.png",RTL Disco (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0Fb4R3k82b5Z/playlist_video.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/0yLbnGGY/Rtl-disco.png",RTL 102.5 DISCO (Samsung TV Plus)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT3000014RV
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/xd3nmL6M/Rtl-traffic.png",RTL Traffic
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/xd3nmL6M/Rtl-traffic.png",RTL Traffic (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdnr3-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/xd3nmL6M/Rtl-traffic.png",RTL Traffic (Greenarw)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/xd3nmL6M/Rtl-traffic.png",RTL Traffic (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist_video.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/G287qyY0/rtl-caliente.png",RTL Caliente
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/G287qyY0/rtl-caliente.png",RTL Caliente (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdnr4-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S8448465/zTYa1Z5Op9ue/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/G287qyY0/rtl-caliente.png",RTL Caliente (Greenarw)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/G287qyY0/rtl-caliente.png",RTL Caliente (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S8448465/zTYa1Z5Op9ue/playlist_video.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/G287qyY0/rtl-caliente.png",RTL Caliente (Tvheadend Veneto)
@@ -1484,22 +1484,22 @@ https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/p
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT3000012PW
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Dk1gnCh/rtl-napule.png",RTL Napulè
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Dk1gnCh/rtl-napule.png",RTL Napulè (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdnr9-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S27134503/0f9AhuwKlhnZ/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Dk1gnCh/rtl-napule.png",RTL Napulè (Greenarw)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Dk1gnCh/rtl-napule.png",RTL Napulè (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S27134503/0f9AhuwKlhnZ/playlist_video.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/PN7bR6n/rtl-bro-sis.png",RTL Bro&Sis
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/PN7bR6n/rtl-bro-sis.png",RTL Bro&Sis (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streamcdnr4-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S75007890/MUGHuxc9dQ3b/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/PN7bR6n/rtl-bro-sis.png",RTL Bro&Sis (Greenarw)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/PN7bR6n/rtl-bro-sis.png",RTL Bro&Sis (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S75007890/MUGHuxc9dQ3b/playlist_video.m3u8
-#EXTINF:-1 tvg-id="DeejayTV.it" tvg-logo="https://i.ibb.co/L5rRn4x/deejay.png",Deejay TV
+#EXTINF:-1 tvg-id="DeejayTV.it" tvg-logo="https://i.ibb.co/L5rRn4x/deejay.png",Deejay TV (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://vdnwndmsb1-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
-#EXTINF:-1 tvg-id="DeejayTV.it" tvg-logo="https://i.ibb.co/L5rRn4x/deejay.png",Deejay TV (Greenarw)
+#EXTINF:-1 tvg-id="DeejayTV.it" tvg-logo="https://i.ibb.co/L5rRn4x/deejay.png",Deejay TV (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
 #EXTINF:-1 tvg-id="DeejayTV.it" tvg-logo="https://i.ibb.co/L5rRn4x/deejay.png",Deejay TV (Tvheadend Veneto)
@@ -1508,10 +1508,10 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/d44c7e14d65e1adbc10b7701aa
 #EXTINF:-1 tvg-id="DeejayTV.it" tvg-logo="https://i.ibb.co/L5rRn4x/deejay.png",Deejay TV (Tvheadend Sardegna)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/e5893da4951e9281f3c31d788ffc81de?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Qcr6x5T/kisskiss.png",Kiss Kiss Tv
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Qcr6x5T/kisskiss.png",Kiss Kiss Tv (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://58f12ffd2447a.streamlock.net/KissKissTV/KissKissTV.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Qcr6x5T/kisskiss.png",Kiss Kiss Tv (Greenarw)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Qcr6x5T/kisskiss.png",Kiss Kiss Tv (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://58f12ffd2447a.streamlock.net/KKMulti/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Qcr6x5T/kisskiss.png",Kiss Kiss Tv (Tvheadend Veneto)
@@ -1520,10 +1520,10 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/298aacea2d7e485f9cae465aec
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Qcr6x5T/kisskiss.png",Kiss Kiss Tv (Tvheadend Sardegna)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://tvheadend-sardegna1.zappr.stream/stream/channel/1ec13cab4c8b82ab543fa547dc6f3278?profile=webtv-vp8-vorbis-webm
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/kXWpRsM/kiss-kiss-napoli.png",KKTV Napoli
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/kXWpRsM/kiss-kiss-napoli.png",KKTV Napoli (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://kkcdn02.fluid.stream/KKTVNapoli/smil:KKTVNapoli.smil/playlist.m3u8?FLID=1
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/kXWpRsM/kiss-kiss-napoli.png",KKTV Napoli (Greenarw)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/kXWpRsM/kiss-kiss-napoli.png",KKTV Napoli (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/JK1J8Mw/kiss-kiss-italia.png",KKTV Italia
@@ -1554,10 +1554,10 @@ https://tvheadend-veneto1.zappr.stream/stream/channel/83ba599bbc6b26193ceda2ca9e
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-ITBA2200008IM
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/GF6HpyS/capital.png",Capital Tv
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/GF6HpyS/capital.png",Capital Tv (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://vdnwndmsa2-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/GF6HpyS/capital.png",Capital Tv (Greenarw)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/GF6HpyS/capital.png",Capital Tv (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/pKHtvzp/radio-splash.png",Radio Splash
@@ -1617,10 +1617,10 @@ https://5a1178b42cc03.streamlock.net/golditalia/golditalia/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/zf3QDL5L/Friuli-Tv-24.png",Friuli Tv 24
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://585b674743bbb.streamlock.net/9080/9080/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/hVmFt9w/retebiella.png",ReteBiella
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/hVmFt9w/retebiella.png",ReteBiella (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://sb.top-ix.org/retebiella/_definst_/streaming/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/hVmFt9w/retebiella.png",ReteBiella (Greenarw)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/hVmFt9w/retebiella.png",ReteBiella (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://sb.top-ix.org/retebiella/streaming/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://images2.imgbox.com/b2/49/MheJqsSq_o.png",VcoAzzurra Tv
@@ -1638,10 +1638,10 @@ https://srvx1.selftv.video/cafe/live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0a/SuperSix_TV_Logo.png",SuperSix
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://5db313b643fd8.streamlock.net/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Bts41Kf/bruno.png",Radio Bruno
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Bts41Kf/bruno.png",Radio Bruno (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://stream3.xdevel.com/video0s975758-1049/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Bts41Kf/bruno.png",Radio Bruno (Greenarw)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/Bts41Kf/bruno.png",Radio Bruno (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://stream7.xdevel.com/video0s975758-1051/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Sportitalia.it" tvg-logo="https://www.capitaladv.eu/wp-content/uploads/2020/07/LOGO-SPORTITALIA-PLUS-HD_2-1.png",Sportitalia
@@ -1748,10 +1748,10 @@ https://cdn8.streamshow.it/cloud-tvrs/tvrs/playlist.m3u8
 #EXTINF:-1 tvg-id="Telecupole.it" tvg-logo="https://i.ibb.co/P6MQJd4/telecupole.png",Telecupole
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://load-balancer.azotosolutions.com/cdnedge40/telecupole/playlist.m3u8
-#EXTINF:-1 tvg-id="Canale8.it" tvg-logo="https://i.ibb.co/fqY2nL1/canale-8.png",Canale 8
+#EXTINF:-1 tvg-id="Canale8.it" tvg-logo="https://i.ibb.co/fqY2nL1/canale-8.png",Canale 8 (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://59d7d6f47d7fc.streamlock.net/canale8/canale8/playlist.m3u8
-#EXTINF:-1 tvg-id="Canale8.it" tvg-logo="https://i.ibb.co/fqY2nL1/canale-8.png",Canale 8 (Greenarw)
+#EXTINF:-1 tvg-id="Canale8.it" tvg-logo="https://i.ibb.co/fqY2nL1/canale-8.png",Canale 8 (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://wms.shared.streamshow.it/canale8/canale8/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/q5kpfDx/euro-tv.png",EuroTv
