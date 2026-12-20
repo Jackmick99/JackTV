@@ -110,7 +110,7 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
 #EXTINF:-1 tvg-id="RTVSanMarino.it" tvg-logo="https://www.litaliaindigitale.it/wp-content/uploads/2026/08/RTV-550-SAN-MARINO.png",RTV San Marino
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://smrtvlive.b-cdn.net/bcdn_token=aRoY62iuqA65SQCZf53rDn6Rod4D9XglpYFSEcAKxAw&token_path=%2Flive&expires=1797755475/live/smrtv-ch01/playlist.m3u8
+https://smrtvlive.b-cdn.net/bcdn_token=3tm8ETT40VwZmOBjkHyxsbHzm1Op-w0BfQxQHHfl9hE&token_path=%2Flive&expires=1797759975/live/smrtv-ch01/playlist.m3u8
 #EXTINF:-1 tvg-id="Canale5.it" tvg-logo="https://i.ibb.co/7JYLQkN/Senza-titolo-2.png",Canale 5 (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live02-seg.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8
