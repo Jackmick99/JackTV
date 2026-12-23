@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-23T06:10:57.688613+00:00",
+  "checked_at": "2026-12-23T13:58:08.420523+00:00",
   "accepted": true,
   "channels": 204,
-  "fresh": 197,
+  "fresh": 199,
   "previous": 0,
-  "missing": 7,
+  "missing": 5,
   "unknown_playlist_ids": [
     "RaiYoyo.it"
   ],
@@ -1093,8 +1093,8 @@
       "id": "A3Nordest.it",
       "name": "A3 Nordest",
       "status": "fresh",
-      "programmes": 58,
-      "until": "20261224005900 +0100",
+      "programmes": 67,
+      "until": "20261224045600 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/fvg.json",
         "source_id": "A3"
@@ -1110,8 +1110,8 @@
       "id": "ReteVeneta.it",
       "name": "Rete Veneta",
       "status": "fresh",
-      "programmes": 57,
-      "until": "20261224001900 +0100",
+      "programmes": 59,
+      "until": "20261224022700 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/veneto.json",
         "source_id": "RV"
@@ -1127,8 +1127,8 @@
       "id": "Tv12.it",
       "name": "Tv 12",
       "status": "fresh",
-      "programmes": 42,
-      "until": "20261224001000 +0100",
+      "programmes": 45,
+      "until": "20261224025700 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/fvg.json",
         "source_id": "TV12"
@@ -1300,10 +1300,13 @@
     {
       "id": "TelecityLombardia.it",
       "name": "Telecity Lombardia",
-      "status": "missing",
-      "programmes": 0,
-      "until": null,
-      "source_used": null,
+      "status": "fresh",
+      "programmes": 97,
+      "until": "20261224000800 +0100",
+      "source_used": {
+        "source_url": "https://epg.zappr.stream/it/dtt/regional/lombardia.json",
+        "source_id": "tlu/TLU_CH22_2003"
+      },
       "sources_attempted": [
         {
           "source_url": "https://epg.zappr.stream/it/dtt/regional/lombardia.json",
@@ -1314,10 +1317,13 @@
     {
       "id": "TelecityPiemonte.it",
       "name": "Telecity Piemonte",
-      "status": "missing",
-      "programmes": 0,
-      "until": null,
-      "source_used": null,
+      "status": "fresh",
+      "programmes": 9,
+      "until": "20261223175400 +0100",
+      "source_used": {
+        "source_url": "https://epg.zappr.stream/it/dtt/regional/piemonte.json",
+        "source_id": "tlu/TLU_CH21_1008"
+      },
       "sources_attempted": [
         {
           "source_url": "https://epg.zappr.stream/it/dtt/regional/piemonte.json",
@@ -1329,8 +1335,8 @@
       "id": "Cremona1.it",
       "name": "Cremona 1",
       "status": "fresh",
-      "programmes": 122,
-      "until": "20261229000000 +0100",
+      "programmes": 142,
+      "until": "20261230000000 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/lombardia.json",
         "source_id": "cr1"
