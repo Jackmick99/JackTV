@@ -1121,6 +1121,18 @@ https://origin-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-ITBC4700002CO
 
+#EXTINF:-1 tvg-id="" tvg-logo="",Telelombardia
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://cb0b3a0b3ff844c895cb6b3b3857d250.msvdn.net/live/S63717959/byRasW9zKG7M/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="",Antenna 3
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://69d13b8719f84a4ab08d78fb55835c83.msvdn.net/live/S18560563/efjhfc0brANp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="",Telenova
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://64b16f23efbee.streamlock.net/telenova/telenova/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Top-calcio-24.png",Top Calcio 24
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://9073d16bd4474fe1ab6625d551a686e9.msvdn.net/live/S30879279/dP3fXYZZlNUe/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Top-calcio-24.png",Top Calcio 24 (Youtube)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798167255/ei/d4Yta5fQJ5-tlu8P3eDEgAw/ip/52.252.247.37/id/smcQvzsh5Qo.14/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-ojvgq5-cb.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/siu/1/bui/AZIlyChM-_xv62vMoPN75C69-StsMx3lLCpJJk3_LD_qtDDnSjC-IDoxsBG4vHVgBVqtSAwqAQ/spc/nfZ8Zj-sdB8XC5LfK7CWFyhddooayMQYpU3nZ0GdAcSLSG2iqJZ6lTdFLLV0chZV03-C5mfUKwWy/vprv/1/ns/M5Ncbb7CV8fNiqwnKT2OjlQb/reg/0/playlist_type/DVR/met/1798145657,/mh/cH/mm/44/mn/sn-ojvgq5-cb/ms/lva/mv/u/mvi/2/pl/17/rms/lva,lva/dover/11/pacing/0/epbp/1/rwd/1/keepalive/yes/fexp/51565115,52227522/n/tGnmroMLMNCMEA/mt/1798144754/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,siu,bui,spc,vprv,ns,reg,playlist_type/sig/AE0s2JYwRgIhAOBg3zXUoZcdeDcCU_2UB9ZKvjgcbdUwfb9Ggm-MJerDAiEA7_dzgoWeBeNt_QR0ebJUoGnizKtRckulaVmkHUAPWl8%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAKC916W_veSMnuSAqyL9FBABeZVWfX_UcTLgbdpWjC-6AiAy120a8Z-ExSsiId98hsrMi2Pmj3EtY6-HEBqNiv_oIg%3D%3D/playlist/index.m3u8
