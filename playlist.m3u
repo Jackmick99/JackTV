@@ -423,6 +423,16 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e43d248c30253fcfa685f39f5ef55d46:04a6997c575b4da1bac97d5aaa8b3c77
 https://wp7-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09716/stb-dash-fhd-avc/SV09716.mpd
+#EXTINF:-1 tvg-id="AlmaTv.it" tvg-logo="https://i.ibb.co/hHLR9Cp/alma-tv.png",Alma Tv
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://sportitaliaamd.akamaized.net/live/Alma_TV/hls/8B620B531085AB9D79DAB5B98F2ADEF3A7F5BE2B/index.m3u8?hdnts=exp=1795545495~acl=/live/Alma_TV/hls/8B620B531085AB9D79DAB5B98F2ADEF3A7F5BE2B/*~hmac=1bae4b47146d163d4dcf35fc369d46b611981f7413f34d624d9f50496bb3b689
+#EXTINF:-1 tvg-id="ClassTvModa.it" tvg-logo="https://i.postimg.cc/7YbLS9xb/Class-Tv-Moda.png",Class Tv Moda
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://www.dailymotion.com/cdn/live/video/x98rt88.m3u8?sec=3FZxZQeceI08NWbQwAxAKdpdnH8gYPtFSg2hr2m8v11-0gQsz2FldP--C6DTACA-
+#EXTINF:-1 tvg-id="ClassTvModa.it" tvg-logo="https://i.postimg.cc/7YbLS9xb/Class-Tv-Moda.png",Class TV Moda (Samsung TV Plus)
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://jmp2.uk/stvp-IT500010AQ
+
 #EXTINF:-1 tvg-id="DiscoveryTurbo.it" tvg-logo="https://i.postimg.cc/rs9SQPFn/Discovery-Turbo.png",Discovery Turbo
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
@@ -447,25 +457,9 @@ https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7D/DASH/Live.mpd
 #EXTINF:-1 tvg-id="La7Cinema.it" tvg-logo="https://i.postimg.cc/8PQprYJ3/la7cinema.png",La7Cinema (m3u8)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 http://102.129.186.182:81/la7d/index.m3u8
-#EXTINF:-1 tvg-id="AlmaTv.it" tvg-logo="https://i.ibb.co/hHLR9Cp/alma-tv.png",Alma Tv
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://sportitaliaamd.akamaized.net/live/Alma_TV/hls/8B620B531085AB9D79DAB5B98F2ADEF3A7F5BE2B/index.m3u8?hdnts=exp=1795545495~acl=/live/Alma_TV/hls/8B620B531085AB9D79DAB5B98F2ADEF3A7F5BE2B/*~hmac=1bae4b47146d163d4dcf35fc369d46b611981f7413f34d624d9f50496bb3b689
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0a/SuperSix_TV_Logo.png",SuperSix
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://5db313b643fd8.streamlock.net/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/tPsg2JrN/Plus-cinema.png",Plus Cinema
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://j78dpbnelq5r-hls-live.mariatvcdn.it/plus/50059bd08562eba8f09669ae8d37d28e.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="ClassTvModa.it" tvg-logo="https://i.postimg.cc/7YbLS9xb/Class-Tv-Moda.png",Class Tv Moda
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://www.dailymotion.com/cdn/live/video/x98rt88.m3u8?sec=3FZxZQeceI08NWbQwAxAKdpdnH8gYPtFSg2hr2m8v11-0gQsz2FldP--C6DTACA-
-#EXTINF:-1 tvg-id="ClassTvModa.it" tvg-logo="https://i.postimg.cc/7YbLS9xb/Class-Tv-Moda.png",Class TV Moda (Samsung TV Plus)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://jmp2.uk/stvp-IT500010AQ
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/zGgKF8JL/Up-Tv.png",Up Tv
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://www.dailymotion.com/cdn/live/video/x8u05e4.m3u8?sec=WpDBDJZBHKQAodqf2F5qb0fV3dAaNSJgfJBlbrBTkh7fXvYiMXw-Cx78_Vu0hp8C
 #EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-News-24.png",Rai News 24 (Rai Play)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1&output=7&forceUserAgent=raiplayappletv
@@ -513,6 +507,9 @@ https://www.dailymotion.com/cdn/live/video/x91c8ww.m3u8?sec=D9OwEfHs-e7O6pQ-qlnR
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT2700002ZN
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/zGgKF8JL/Up-Tv.png",Up Tv
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://www.dailymotion.com/cdn/live/video/x8u05e4.m3u8?sec=WpDBDJZBHKQAodqf2F5qb0fV3dAaNSJgfJBlbrBTkh7fXvYiMXw-Cx78_Vu0hp8C
 #EXTINF:-1 tvg-id="Bloomberg.it" tvg-logo="https://i.ibb.co/b7v4NGw/bloomberg.png",Bloomberg
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://www.bloomberg.com/media-manifest/streams/eu.m3u8
@@ -1107,6 +1104,9 @@ https://64b16f23efbee.streamlock.net/telenova/telenova/playlist.m3u8
 #EXTINF:-1 tvg-id="TelecityLombardia.it" tvg-logo="https://i.postimg.cc/sDxfXZf7/telecity.png",Telecity Lombardia
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://64b16f23efbee.streamlock.net/telecitylombardia/telecitylombardia/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0a/SuperSix_TV_Logo.png",SuperSix
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://5db313b643fd8.streamlock.net/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8
 #EXTINF:-1 tvg-id="Cremona1.it" tvg-logo="https://i.postimg.cc/G22x1805/cremona-1.png",Cremona 1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://cdn2.streamshow.it/cloud-cremona1/cremona1/chunklist.m3u8
