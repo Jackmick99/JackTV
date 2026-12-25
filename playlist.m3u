@@ -166,7 +166,7 @@ https://raievent10-elem-live.akamaized.net/hls/live/619189/raievent10/raievent10
 https://raievent10-dash-live.akamaized.net/dash/live/664000/raievent10/manifest.mpd
 #EXTINF:-1 tvg-id="RTVSanMarino.it" tvg-logo="https://www.litaliaindigitale.it/wp-content/uploads/2026/08/RTV-550-SAN-MARINO.png",RTV San Marino
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://smrtvlive.b-cdn.net/bcdn_token=ilYvrLUlYN8n2ApHuBsIP3cEEuL8tu-3gqMgUQsga-o&token_path=%2Flive&expires=1798165872/live/smrtv-ch01/playlist.m3u8
+https://smrtvlive.b-cdn.net/bcdn_token=afmjmQGWDmIVe57fYF24wFbpgufo7Iv6pDciPoBaQFQ&token_path=%2Flive&expires=1798173074/live/smrtv-ch01/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai4.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Rai_4_-_Logo_2016.svg/330px-Rai_4_-_Logo_2016.svg.png",Rai 4 (Rai Play)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746966&output=7&forceUserAgent=raiplayappletv
