@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T06:06:34.262448+00:00",
+  "checked_at": "2026-12-26T13:21:03.878698+00:00",
   "accepted": true,
   "channels": 204,
   "fresh": 199,
@@ -3173,8 +3173,8 @@
       "id": "RecordNews.br",
       "name": "Record News",
       "status": "fresh",
-      "programmes": 111,
-      "until": "20261229060000 +0000",
+      "programmes": 112,
+      "until": "20261230060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz",
         "source_id": "São.Paulo/SP.Record.News.br"
