@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-27T13:31:07.586838+00:00",
+  "checked_at": "2026-12-27T22:24:40.981383+00:00",
   "accepted": true,
   "channels": 204,
-  "fresh": 198,
-  "previous": 1,
+  "fresh": 199,
+  "previous": 0,
   "missing": 5,
   "unknown_playlist_ids": [
     "RaiYoyo.it"
@@ -1097,8 +1097,8 @@
       "id": "A3Nordest.it",
       "name": "A3 Nordest",
       "status": "fresh",
-      "programmes": 64,
-      "until": "20261228044100 +0100",
+      "programmes": 62,
+      "until": "20261228045800 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/fvg.json",
         "source_id": "A3"
@@ -1114,8 +1114,8 @@
       "id": "ReteVeneta.it",
       "name": "Rete Veneta",
       "status": "fresh",
-      "programmes": 63,
-      "until": "20261228015900 +0100",
+      "programmes": 73,
+      "until": "20261228045400 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/veneto.json",
         "source_id": "RV"
@@ -1131,7 +1131,7 @@
       "id": "Tv12.it",
       "name": "Tv 12",
       "status": "fresh",
-      "programmes": 54,
+      "programmes": 60,
       "until": "20261228031200 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/fvg.json",
@@ -1305,8 +1305,8 @@
       "id": "TelecityLombardia.it",
       "name": "Telecity Lombardia",
       "status": "fresh",
-      "programmes": 27,
-      "until": "20261228000900 +0100",
+      "programmes": 40,
+      "until": "20261229000800 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/lombardia.json",
         "source_id": "tlu/TLU_CH22_2003"
@@ -1322,7 +1322,7 @@
       "id": "TelecityPiemonte.it",
       "name": "Telecity Piemonte",
       "status": "fresh",
-      "programmes": 28,
+      "programmes": 26,
       "until": "20261228000900 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/piemonte.json",
@@ -1338,10 +1338,13 @@
     {
       "id": "Cremona1.it",
       "name": "Cremona 1",
-      "status": "previous",
+      "status": "fresh",
       "programmes": 136,
-      "until": "20270102000000 +0100",
-      "source_used": null,
+      "until": "20270103000000 +0100",
+      "source_used": {
+        "source_url": "https://epg.zappr.stream/it/dtt/regional/lombardia.json",
+        "source_id": "cr1"
+      },
       "sources_attempted": [
         {
           "source_url": "https://epg.zappr.stream/it/dtt/regional/lombardia.json",
@@ -1473,8 +1476,8 @@
       "id": "Canale8.it",
       "name": "Canale 8",
       "status": "fresh",
-      "programmes": 18,
-      "until": "20261228002100 +0100",
+      "programmes": 7,
+      "until": "20261228021900 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/campania.json",
         "source_id": "nap/NAP_CH41_8005"
@@ -1490,8 +1493,8 @@
       "id": "Canale21.it",
       "name": "Canale 21",
       "status": "fresh",
-      "programmes": 25,
-      "until": "20261228022900 +0100",
+      "programmes": 4,
+      "until": "20261228151200 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/campania.json",
         "source_id": "nap/NAP_CH41_8001"
@@ -2328,8 +2331,8 @@
       "id": "ZDF.de",
       "name": "ZDF",
       "status": "fresh",
-      "programmes": 81,
-      "until": "20261230043000 +0000",
+      "programmes": 104,
+      "until": "20261231001500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
         "source_id": "ZDF.de"
@@ -2345,8 +2348,8 @@
       "id": "DasErste.de",
       "name": "Das Erste",
       "status": "fresh",
-      "programmes": 87,
-      "until": "20261230043000 +0000",
+      "programmes": 101,
+      "until": "20261231004300 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
         "source_id": "Das.Erste.de"
@@ -2362,8 +2365,8 @@
       "id": "RTLLetzebuerg.lu",
       "name": "RTL Lëtzebuerg",
       "status": "fresh",
-      "programmes": 52,
-      "until": "20261230050000 -0100",
+      "programmes": 50,
+      "until": "20261231050000 -0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_LU1.xml.gz",
         "source_id": "RTL.Lëtzebuerg.lu"
@@ -2379,8 +2382,8 @@
       "id": "Prosieben.de",
       "name": "Prosieben",
       "status": "fresh",
-      "programmes": 87,
-      "until": "20261230040500 +0000",
+      "programmes": 118,
+      "until": "20261231010000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
         "source_id": "ProSieben.de"
@@ -2396,8 +2399,8 @@
       "id": "Sixx.de",
       "name": "Sixx",
       "status": "fresh",
-      "programmes": 70,
-      "until": "20261230040500 +0000",
+      "programmes": 87,
+      "until": "20261231003500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
         "source_id": "sixx.de"
@@ -2413,8 +2416,8 @@
       "id": "Sat1.de",
       "name": "Sat.1",
       "status": "fresh",
-      "programmes": 59,
-      "until": "20261230040400 +0000",
+      "programmes": 77,
+      "until": "20261231013000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
         "source_id": "SAT.1.de"
@@ -2430,8 +2433,8 @@
       "id": "arteDE.de",
       "name": "arte DE",
       "status": "fresh",
-      "programmes": 77,
-      "until": "20261230033000 +0000",
+      "programmes": 94,
+      "until": "20261231004500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
         "source_id": "ARTE.de"
@@ -3263,8 +3266,8 @@
       "id": "TVP1.pl",
       "name": "TVP 1",
       "status": "fresh",
-      "programmes": 190,
-      "until": "20261231000000 -0600",
+      "programmes": 194,
+      "until": "20270101000000 -0600",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz",
         "source_id": "TVP.1.HD.pl"
@@ -3280,8 +3283,8 @@
       "id": "TVP2.pl",
       "name": "TVP 2",
       "status": "fresh",
-      "programmes": 123,
-      "until": "20261231003000 -0600",
+      "programmes": 116,
+      "until": "20270101003000 -0600",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz",
         "source_id": "TVP.2.pl"
@@ -3298,7 +3301,7 @@
       "name": "TVP 3 Krakow",
       "status": "fresh",
       "programmes": 428,
-      "until": "20261231000000 -0600",
+      "until": "20270101000000 -0600",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz",
         "source_id": "TVP.3.Kraków.pl"
@@ -3314,8 +3317,8 @@
       "id": "TVPSport.pl",
       "name": "TVP Sport",
       "status": "fresh",
-      "programmes": 87,
-      "until": "20261231003500 -0600",
+      "programmes": 83,
+      "until": "20270101002000 -0600",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz",
         "source_id": "TVP.Sport.HD.pl"
@@ -3331,8 +3334,8 @@
       "id": "TVPPolonia.pl",
       "name": "TVP Polonia",
       "status": "fresh",
-      "programmes": 204,
-      "until": "20261231000000 -0600",
+      "programmes": 202,
+      "until": "20270101003000 -0600",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz",
         "source_id": "TVP.Polonia.pl"
@@ -3348,8 +3351,8 @@
       "id": "TVPInfo.pl",
       "name": "TVP Info",
       "status": "fresh",
-      "programmes": 406,
-      "until": "20261231000000 -0600",
+      "programmes": 386,
+      "until": "20270101000000 -0600",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz",
         "source_id": "TVP.Info.pl"
@@ -3366,7 +3369,7 @@
       "name": "TVP World",
       "status": "fresh",
       "programmes": 552,
-      "until": "20261231000000 -0600",
+      "until": "20270101000000 -0600",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz",
         "source_id": "TVP.World.pl"
@@ -3382,8 +3385,8 @@
       "id": "4FunTv.pl",
       "name": "4Fun Tv",
       "status": "fresh",
-      "programmes": 83,
-      "until": "20261231000000 -0600",
+      "programmes": 73,
+      "until": "20270101000000 -0600",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz",
         "source_id": "4FUN.TV.pl"
@@ -3399,8 +3402,8 @@
       "id": "TRT1.tr",
       "name": "TRT 1",
       "status": "fresh",
-      "programmes": 41,
-      "until": "20261230010500 +0300",
+      "programmes": 40,
+      "until": "20261230001500 +0300",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
         "source_id": "TRT.1.HD.tr"
@@ -3416,8 +3419,8 @@
       "id": "TRTTurk.tr",
       "name": "TRT Turk",
       "status": "fresh",
-      "programmes": 106,
-      "until": "20261231003000 +0300",
+      "programmes": 108,
+      "until": "20261230003000 +0300",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
         "source_id": "TRT.TÜRK.tr"
@@ -3433,7 +3436,7 @@
       "id": "TV8.tr",
       "name": "TV8",
       "status": "fresh",
-      "programmes": 30,
+      "programmes": 34,
       "until": "20261230001500 +0300",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
@@ -3450,7 +3453,7 @@
       "id": "TRTSpor.tr",
       "name": "TRT Spor",
       "status": "fresh",
-      "programmes": 54,
+      "programmes": 57,
       "until": "20261230010000 +0300",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
