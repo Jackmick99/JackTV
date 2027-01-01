@@ -497,9 +497,6 @@ https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798856179/ei/
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT2600009QD
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/XJbBF4nt/Italia-136.png",Italia 136 (France 24)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-https://liveac915ha.streamcloud.it/channel08/playlist.m3u8
 #EXTINF:-1 tvg-id="ClassCNBC.it" tvg-logo="https://i.ibb.co/KN3KpLL/msnbc.png",Class CNBC
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://www.dailymotion.com/cdn/live/video/x91c8ww.m3u8?sec=D9OwEfHs-e7O6pQ-qlnROg
@@ -1077,6 +1074,9 @@ http://fms.tvavicenza.it:1935/telechiara/diretta/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/dDBRGPg/telecitta.png",Telecittà
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://soobeat.fluid.stream/Telecitta/livestream/playlist.m3u8?FLID=2&type=.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/XnBp0hT.png",La Tenda Tv
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+https://2-fss-1.streamhoster.com/pl_148/206202-2980948-1/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/wyzPjmg/orler.png",Orler TV
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://w1.mediastreaming.it/orlertv/livestream/playlist.m3u8
