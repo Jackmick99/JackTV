@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T19:57:10.003057+00:00",
+  "checked_at": "2027-01-01T07:07:38.886392+00:00",
   "accepted": true,
   "channels": 204,
   "fresh": 199,
@@ -14,8 +14,8 @@
       "id": "Rai1.it",
       "name": "Rai 1",
       "status": "fresh",
-      "programmes": 114,
-      "until": "20270102213000 +0100",
+      "programmes": 118,
+      "until": "20270103235500 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Rai1.it"
@@ -31,8 +31,8 @@
       "id": "Rai2.it",
       "name": "Rai 2",
       "status": "fresh",
-      "programmes": 142,
-      "until": "20270102232000 +0100",
+      "programmes": 136,
+      "until": "20270103224000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Rai2.it"
@@ -48,8 +48,8 @@
       "id": "Rai3.it",
       "name": "Rai 3",
       "status": "fresh",
-      "programmes": 129,
-      "until": "20270102235500 +0100",
+      "programmes": 125,
+      "until": "20270103231500 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Rai3.it"
@@ -65,8 +65,8 @@
       "id": "RTVSanMarino.it",
       "name": "RTV San Marino",
       "status": "fresh",
-      "programmes": 116,
-      "until": "20270103013000 +0000",
+      "programmes": 108,
+      "until": "20270104020500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "San.Marino.RTV.it"
@@ -82,8 +82,8 @@
       "id": "Canale5.it",
       "name": "Canale 5",
       "status": "fresh",
-      "programmes": 119,
-      "until": "20270103003700 +0000",
+      "programmes": 125,
+      "until": "20270104002900 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Canale.5.it"
@@ -99,8 +99,8 @@
       "id": "Italia1.it",
       "name": "Italia 1",
       "status": "fresh",
-      "programmes": 103,
-      "until": "20270103000700 +0000",
+      "programmes": 113,
+      "until": "20270104005700 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Italia.1.it"
@@ -116,8 +116,8 @@
       "id": "Rete4.it",
       "name": "Rete 4",
       "status": "fresh",
-      "programmes": 91,
-      "until": "20270103011300 +0000",
+      "programmes": 87,
+      "until": "20270104011300 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Rete.4.it"
@@ -133,8 +133,8 @@
       "id": "MediasetItaliaAustralia.it",
       "name": "Mediaset Italia Australia",
       "status": "fresh",
-      "programmes": 96,
-      "until": "20270103010000 +0000",
+      "programmes": 99,
+      "until": "20270104000500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Mediaset.Italia.-.Australia.e.Asia.it"
@@ -150,8 +150,8 @@
       "id": "MediasetItaliaEuropa.it",
       "name": "Mediaset Italia Europa",
       "status": "fresh",
-      "programmes": 99,
-      "until": "20270103001200 +0000",
+      "programmes": 102,
+      "until": "20270104000600 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Mediaset.Italia.-.Europa.e.Africa.it"
@@ -167,8 +167,8 @@
       "id": "MediasetItaliaAmerica.it",
       "name": "Mediaset Italia America",
       "status": "fresh",
-      "programmes": 99,
-      "until": "20270103010000 +0000",
+      "programmes": 101,
+      "until": "20270104010000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Mediaset.Italia.-.America.it"
@@ -184,8 +184,8 @@
       "id": "20Mediaset.it",
       "name": "20 Mediaset",
       "status": "fresh",
-      "programmes": 108,
-      "until": "20270103013200 +0000",
+      "programmes": 105,
+      "until": "20270104015800 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "20.it"
@@ -201,8 +201,8 @@
       "id": "La7.it",
       "name": "La7",
       "status": "fresh",
-      "programmes": 132,
-      "until": "20270103040000 +0000",
+      "programmes": 134,
+      "until": "20270104035000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "LA7.HD.it"
@@ -218,8 +218,8 @@
       "id": "La7Cinema.it",
       "name": "La7Cinema",
       "status": "fresh",
-      "programmes": 59,
-      "until": "20270103043000 +0000",
+      "programmes": 60,
+      "until": "20270104044000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "LA7.CINEMA.it"
@@ -235,8 +235,8 @@
       "id": "Tv8.it",
       "name": "Tv8",
       "status": "fresh",
-      "programmes": 102,
-      "until": "20270103041500 +0000",
+      "programmes": 98,
+      "until": "20270104041000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "TV8.HD.it"
@@ -252,8 +252,8 @@
       "id": "Nove.it",
       "name": "Nove",
       "status": "fresh",
-      "programmes": 79,
-      "until": "20270103000000 +0100",
+      "programmes": 76,
+      "until": "20270104000000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Nove.it"
@@ -269,8 +269,8 @@
       "id": "Eurosport1.it",
       "name": "Eurosport 1",
       "status": "fresh",
-      "programmes": 93,
-      "until": "20270103050000 +0000",
+      "programmes": 88,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "Eurosport.1.I.ch"
@@ -286,8 +286,8 @@
       "id": "Eurosport2.it",
       "name": "Eurosport 2",
       "status": "fresh",
-      "programmes": 98,
-      "until": "20270103044500 +0000",
+      "programmes": 101,
+      "until": "20270104050000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "Eurosport.2.I.ch"
@@ -303,7 +303,7 @@
       "id": "RDSSocialTv.it",
       "name": "RDS Social Tv",
       "status": "fresh",
-      "programmes": 149,
+      "programmes": 125,
       "until": "20270107010000 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/national.json",
@@ -320,8 +320,8 @@
       "id": "Rai4.it",
       "name": "Rai 4",
       "status": "fresh",
-      "programmes": 94,
-      "until": "20270102225100 +0100",
+      "programmes": 92,
+      "until": "20270103225600 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Rai4.it"
@@ -338,7 +338,7 @@
       "name": "Rai 5",
       "status": "fresh",
       "programmes": 105,
-      "until": "20270102234300 +0100",
+      "until": "20270103234500 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Rai5.it"
@@ -355,7 +355,7 @@
       "name": "Rai Movie",
       "status": "fresh",
       "programmes": 56,
-      "until": "20270102231500 +0100",
+      "until": "20270103224500 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "RaiMovie.it"
@@ -371,8 +371,8 @@
       "id": "RaiNews24.it",
       "name": "Rai News 24",
       "status": "fresh",
-      "programmes": 273,
-      "until": "20270102233000 +0100",
+      "programmes": 271,
+      "until": "20270103233000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "RaiNews24.it"
@@ -388,8 +388,8 @@
       "id": "RaiSport.it",
       "name": "Rai Sport HD",
       "status": "fresh",
-      "programmes": 63,
-      "until": "20270102225000 +0100",
+      "programmes": 70,
+      "until": "20270103235000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "RaiSport.it"
@@ -405,8 +405,8 @@
       "id": "RaiPremium.it",
       "name": "Rai Premium",
       "status": "fresh",
-      "programmes": 82,
-      "until": "20270102231000 +0100",
+      "programmes": 77,
+      "until": "20270103230000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "RaiPremium.it"
@@ -422,8 +422,8 @@
       "id": "RaiGulp.it",
       "name": "Rai Gulp",
       "status": "fresh",
-      "programmes": 370,
-      "until": "20270102235500 +0100",
+      "programmes": 367,
+      "until": "20270103234500 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "RaiGulp.it"
@@ -440,7 +440,7 @@
       "name": "Italiana",
       "status": "fresh",
       "programmes": 47,
-      "until": "20270101053000 +0000",
+      "until": "20270102052500 +0000",
       "source_used": {
         "source_url": "https://tvit.leicaflorianrobert.dev/epg/list.xml",
         "source_id": "italiana"
@@ -456,8 +456,8 @@
       "id": "RaiStoria.it",
       "name": "Rai Storia",
       "status": "fresh",
-      "programmes": 143,
-      "until": "20270102225000 +0100",
+      "programmes": 145,
+      "until": "20270103231500 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "RaiStoria.it"
@@ -473,8 +473,8 @@
       "id": "RaiRadio2.it",
       "name": "Rai Radio 2",
       "status": "fresh",
-      "programmes": 67,
-      "until": "20270102230000 +0100",
+      "programmes": 65,
+      "until": "20270103230000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "RaiRadio2.it"
@@ -490,8 +490,8 @@
       "id": "UninettunoUniversityTv.it",
       "name": "Uninettuno University Tv",
       "status": "fresh",
-      "programmes": 78,
-      "until": "20270103041000 +0000",
+      "programmes": 79,
+      "until": "20270104041000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "UniNettuno.University.TV.ch"
@@ -507,8 +507,8 @@
       "id": "InterTv.it",
       "name": "Inter Tv",
       "status": "fresh",
-      "programmes": 151,
-      "until": "20270103040000 +0000",
+      "programmes": 143,
+      "until": "20270104040000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Inter.TV.it"
@@ -525,7 +525,7 @@
       "name": "Supertennis",
       "status": "fresh",
       "programmes": 14,
-      "until": "20270102230000 +0000",
+      "until": "20270103230000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "SuperTennis.HD.it"
@@ -541,8 +541,8 @@
       "id": "MediasetExtra.it",
       "name": "Mediaset Extra",
       "status": "fresh",
-      "programmes": 91,
-      "until": "20270103011200 +0000",
+      "programmes": 89,
+      "until": "20270104004000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Mediaset.Extra.it"
@@ -558,8 +558,8 @@
       "id": "La5.it",
       "name": "La 5",
       "status": "fresh",
-      "programmes": 89,
-      "until": "20270103012200 +0000",
+      "programmes": 92,
+      "until": "20270104013500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "La.5.it"
@@ -575,8 +575,8 @@
       "id": "Italia2.it",
       "name": "Italia 2",
       "status": "fresh",
-      "programmes": 161,
-      "until": "20270103003200 +0000",
+      "programmes": 160,
+      "until": "20270104000900 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Italia.2.it"
@@ -592,8 +592,8 @@
       "id": "27Twentyseven.it",
       "name": "27 Twentyseven",
       "status": "fresh",
-      "programmes": 84,
-      "until": "20270103003700 +0000",
+      "programmes": 94,
+      "until": "20270104004400 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "27.Twentyseven.it"
@@ -609,8 +609,8 @@
       "id": "Cine34.it",
       "name": "Cine34",
       "status": "fresh",
-      "programmes": 55,
-      "until": "20270103002000 +0000",
+      "programmes": 56,
+      "until": "20270104010200 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Cine34.it"
@@ -626,8 +626,8 @@
       "id": "Focus.it",
       "name": "Focus",
       "status": "fresh",
-      "programmes": 96,
-      "until": "20270103000800 +0000",
+      "programmes": 100,
+      "until": "20270104004500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Focus.it"
@@ -643,8 +643,8 @@
       "id": "TopCrime.it",
       "name": "Top Crime",
       "status": "fresh",
-      "programmes": 112,
-      "until": "20270103002900 +0000",
+      "programmes": 106,
+      "until": "20270104001500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Top.Crime.it"
@@ -661,7 +661,7 @@
       "name": "Iris",
       "status": "fresh",
       "programmes": 50,
-      "until": "20270103003600 +0000",
+      "until": "20270104012500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Iris.it"
@@ -677,8 +677,8 @@
       "id": "Tgcom24.it",
       "name": "Tgcom24",
       "status": "fresh",
-      "programmes": 149,
-      "until": "20270103000000 +0000",
+      "programmes": 142,
+      "until": "20270104001000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "TGCom.it"
@@ -695,7 +695,7 @@
       "name": "Boing",
       "status": "fresh",
       "programmes": 389,
-      "until": "20270103000500 +0000",
+      "until": "20270104000500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Boing.it"
@@ -711,8 +711,8 @@
       "id": "Cartoonito.it",
       "name": "Cartoonito",
       "status": "fresh",
-      "programmes": 478,
-      "until": "20270103000000 +0000",
+      "programmes": 476,
+      "until": "20270104000000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Cartoonito.it"
@@ -728,7 +728,7 @@
       "id": "105Tv.it",
       "name": "105 Tv",
       "status": "fresh",
-      "programmes": 2199,
+      "programmes": 1809,
       "until": "20270105065900 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/national.json",
@@ -745,8 +745,8 @@
       "id": "R101.it",
       "name": "R101",
       "status": "fresh",
-      "programmes": 485,
-      "until": "20270103000000 +0000",
+      "programmes": 476,
+      "until": "20270104000100 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "R101tv.it"
@@ -762,8 +762,8 @@
       "id": "VirginRadio.it",
       "name": "Virgin Radio",
       "status": "fresh",
-      "programmes": 462,
-      "until": "20270103000000 +0000",
+      "programmes": 464,
+      "until": "20270104000200 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Virgin.Radio.it"
@@ -780,7 +780,7 @@
       "name": "RMC",
       "status": "fresh",
       "programmes": 16,
-      "until": "20270103050000 +0000",
+      "until": "20270104050000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "RMC.it"
@@ -796,8 +796,8 @@
       "id": "RadioNorba.it",
       "name": "Radio Norba",
       "status": "fresh",
-      "programmes": 90,
-      "until": "20270103044000 +0000",
+      "programmes": 83,
+      "until": "20270104040000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "RADIONORBA.TV.it"
@@ -814,7 +814,7 @@
       "name": "Real Time",
       "status": "fresh",
       "programmes": 107,
-      "until": "20270103000000 +0100",
+      "until": "20270104000000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Real.Time.it"
@@ -830,8 +830,8 @@
       "id": "DMAX.it",
       "name": "DMAX",
       "status": "fresh",
-      "programmes": 107,
-      "until": "20270103000000 +0100",
+      "programmes": 115,
+      "until": "20270104000000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "DMAX.it"
@@ -847,8 +847,8 @@
       "id": "Discovery.it",
       "name": "Discovery",
       "status": "fresh",
-      "programmes": 90,
-      "until": "20270104004500 +0100",
+      "programmes": 93,
+      "until": "20270105002000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Discovery.Channel.it"
@@ -864,8 +864,8 @@
       "id": "Giallo.it",
       "name": "Giallo",
       "status": "fresh",
-      "programmes": 80,
-      "until": "20270103000000 +0100",
+      "programmes": 82,
+      "until": "20270104000000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Giallo.TV.it"
@@ -881,8 +881,8 @@
       "id": "HGTV.it",
       "name": "HGTV",
       "status": "fresh",
-      "programmes": 124,
-      "until": "20270103000000 +0100",
+      "programmes": 113,
+      "until": "20270104000000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "HGTV.it"
@@ -898,8 +898,8 @@
       "id": "FoodNetwork.it",
       "name": "Food Network",
       "status": "fresh",
-      "programmes": 165,
-      "until": "20270103000000 +0100",
+      "programmes": 163,
+      "until": "20270104000000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Food.Network.it"
@@ -916,7 +916,7 @@
       "name": "Discovery Turbo",
       "status": "fresh",
       "programmes": 159,
-      "until": "20270107020000 +0100",
+      "until": "20270108020000 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/national.json",
         "source_id": "1384"
@@ -932,8 +932,8 @@
       "id": "frisbee.it",
       "name": "frisbee",
       "status": "fresh",
-      "programmes": 492,
-      "until": "20270107010500 +0100",
+      "programmes": 524,
+      "until": "20270108010500 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/national.json",
         "source_id": "189"
@@ -953,8 +953,8 @@
       "id": "K2.it",
       "name": "K2",
       "status": "fresh",
-      "programmes": 566,
-      "until": "20270107012000 +0100",
+      "programmes": 567,
+      "until": "20270108012000 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/national.json",
         "source_id": "225"
@@ -974,8 +974,8 @@
       "id": "Super!.it",
       "name": "Super!",
       "status": "fresh",
-      "programmes": 239,
-      "until": "20270103043500 +0000",
+      "programmes": 238,
+      "until": "20270104043000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Super!.it"
@@ -991,8 +991,8 @@
       "id": "Cielo.it",
       "name": "Cielo",
       "status": "fresh",
-      "programmes": 117,
-      "until": "20270103043500 +0000",
+      "programmes": 114,
+      "until": "20270104041500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "cielo.it"
@@ -1008,8 +1008,8 @@
       "id": "SkyTG24.it",
       "name": "Sky TG24",
       "status": "fresh",
-      "programmes": 233,
-      "until": "20270103043000 +0000",
+      "programmes": 232,
+      "until": "20270104043000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Sky.TG24.it"
@@ -1025,8 +1025,8 @@
       "id": "Euronews.it",
       "name": "Euronews",
       "status": "fresh",
-      "programmes": 354,
-      "until": "20270103041200 +0000",
+      "programmes": 375,
+      "until": "20270104041200 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "Euronews.I.ch"
@@ -1042,8 +1042,8 @@
       "id": "TV2000.it",
       "name": "TV2000",
       "status": "fresh",
-      "programmes": 239,
-      "until": "20270107011500 +0100",
+      "programmes": 243,
+      "until": "20270108011500 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/national.json",
         "source_id": "633"
@@ -1060,7 +1060,7 @@
       "name": "Senato Tv",
       "status": "fresh",
       "programmes": 25,
-      "until": "20270103050000 +0000",
+      "until": "20270104050000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "Senato.TV.ch"
@@ -1077,7 +1077,7 @@
       "name": "Camera dei Deputati",
       "status": "fresh",
       "programmes": 25,
-      "until": "20270103050000 +0000",
+      "until": "20270104050000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "Camera.dei.Deputati.ch"
@@ -1093,8 +1093,8 @@
       "id": "A3Nordest.it",
       "name": "A3 Nordest",
       "status": "fresh",
-      "programmes": 73,
-      "until": "20270101044500 +0100",
+      "programmes": 63,
+      "until": "20270102015200 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/fvg.json",
         "source_id": "A3"
@@ -1111,7 +1111,7 @@
       "name": "Rete Veneta",
       "status": "fresh",
       "programmes": 58,
-      "until": "20270101030400 +0100",
+      "until": "20270102020100 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/veneto.json",
         "source_id": "RV"
@@ -1142,7 +1142,7 @@
       "name": "TVA Vicenza",
       "status": "fresh",
       "programmes": 181,
-      "until": "20270107061000 +0100",
+      "until": "20270108061000 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/bolzano.json",
         "source_id": "E"
@@ -1159,7 +1159,7 @@
       "name": "Telechiara",
       "status": "fresh",
       "programmes": 143,
-      "until": "20270107002000 +0100",
+      "until": "20270108004500 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/bolzano.json",
         "source_id": "C"
@@ -1176,7 +1176,7 @@
       "name": "RTL 102.5",
       "status": "fresh",
       "programmes": 40,
-      "until": "20270103020000 +0000",
+      "until": "20270104020000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "RTL.102.5.HD.it"
@@ -1193,7 +1193,7 @@
       "name": "Radio Freccia",
       "status": "fresh",
       "programmes": 27,
-      "until": "20270102230000 +0000",
+      "until": "20270103230000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "RADIOFRECCIA.HD.it"
@@ -1210,7 +1210,7 @@
       "name": "Deejay TV",
       "status": "fresh",
       "programmes": 31,
-      "until": "20270102230000 +0000",
+      "until": "20270103230000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Deejay.TV.it"
@@ -1227,7 +1227,7 @@
       "name": "Radio Italia",
       "status": "fresh",
       "programmes": 35,
-      "until": "20270103040000 +0000",
+      "until": "20270104040000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Radio.Italia.TV.HD.it"
@@ -1244,7 +1244,7 @@
       "name": "Alma Tv",
       "status": "fresh",
       "programmes": 239,
-      "until": "20270107060000 +0100",
+      "until": "20270108060000 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/national.json",
         "source_id": "16"
@@ -1261,7 +1261,7 @@
       "name": "Telenorba",
       "status": "fresh",
       "programmes": 184,
-      "until": "20270107000000 +0100",
+      "until": "20270108000000 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/puglia.json",
         "source_id": "11313512"
@@ -1278,7 +1278,7 @@
       "name": "Tg Norba 24",
       "status": "fresh",
       "programmes": 244,
-      "until": "20270107000000 +0100",
+      "until": "20270108000000 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/puglia.json",
         "source_id": "13292552"
@@ -1298,8 +1298,8 @@
       "id": "TelecityLombardia.it",
       "name": "Telecity Lombardia",
       "status": "fresh",
-      "programmes": 32,
-      "until": "20270101000900 +0100",
+      "programmes": 25,
+      "until": "20270102000800 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/lombardia.json",
         "source_id": "tlu/TLU_CH22_2003"
@@ -1315,8 +1315,8 @@
       "id": "TelecityPiemonte.it",
       "name": "Telecity Piemonte",
       "status": "fresh",
-      "programmes": 32,
-      "until": "20270101000900 +0100",
+      "programmes": 25,
+      "until": "20270102000800 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/piemonte.json",
         "source_id": "tlu/TLU_CH21_1008"
@@ -1332,7 +1332,7 @@
       "id": "Cremona1.it",
       "name": "Cremona 1",
       "status": "fresh",
-      "programmes": 152,
+      "programmes": 135,
       "until": "20270107000000 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/lombardia.json",
@@ -1350,7 +1350,7 @@
       "name": "Sportitalia",
       "status": "fresh",
       "programmes": 157,
-      "until": "20270107013000 +0100",
+      "until": "20270108013000 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/national.json",
         "source_id": "1387"
@@ -1366,8 +1366,8 @@
       "id": "SISolocalcio.it",
       "name": "SI Solocalcio",
       "status": "fresh",
-      "programmes": 72,
-      "until": "20270104000000 +0100",
+      "programmes": 70,
+      "until": "20270105010000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Solocalcio.it.it"
@@ -1383,8 +1383,8 @@
       "id": "ACISportTv.it",
       "name": "ACI Sport Tv",
       "status": "fresh",
-      "programmes": 67,
-      "until": "20270102230000 +0000",
+      "programmes": 70,
+      "until": "20270104041031 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "ACI.Sport.Tv.it"
@@ -1400,8 +1400,8 @@
       "id": "ClassCNBC.it",
       "name": "Class CNBC",
       "status": "fresh",
-      "programmes": 163,
-      "until": "20270103010500 +0000",
+      "programmes": 190,
+      "until": "20270104013000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Class.CNBC.it"
@@ -1418,7 +1418,7 @@
       "name": "Class Tv Moda",
       "status": "fresh",
       "programmes": 393,
-      "until": "20270107063000 +0100",
+      "until": "20270108063000 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/national.json",
         "source_id": "101"
@@ -1434,8 +1434,8 @@
       "id": "etvMarche.it",
       "name": "etv Marche",
       "status": "fresh",
-      "programmes": 29,
-      "until": "20270101000000 +0100",
+      "programmes": 66,
+      "until": "20270104000000 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/bolzano.json",
         "source_id": "Palinsesto_Marche"
@@ -1452,7 +1452,7 @@
       "name": "Telecupole",
       "status": "fresh",
       "programmes": 26,
-      "until": "20270103080000 +0000",
+      "until": "20270104080000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "Telecupole.ch"
@@ -1482,8 +1482,8 @@
       "id": "Canale21.it",
       "name": "Canale 21",
       "status": "fresh",
-      "programmes": 18,
-      "until": "20261231232400 +0100",
+      "programmes": 13,
+      "until": "20270103015000 +0100",
       "source_used": {
         "source_url": "https://epg.zappr.stream/it/dtt/regional/campania.json",
         "source_id": "nap/NAP_CH41_8001"
@@ -1500,7 +1500,7 @@
       "name": "Bloomberg",
       "status": "fresh",
       "programmes": 115,
-      "until": "20270103040000 +0000",
+      "until": "20270104030000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "Bloomberg.it"
@@ -1516,8 +1516,8 @@
       "id": "TRMH24.it",
       "name": "TRM H24",
       "status": "fresh",
-      "programmes": 234,
-      "until": "20270103044500 +0000",
+      "programmes": 242,
+      "until": "20270104044500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
         "source_id": "TRM.h24.it"
@@ -1533,8 +1533,8 @@
       "id": "TVSLO1.si",
       "name": "TV SLO 1",
       "status": "fresh",
-      "programmes": 171,
-      "until": "20270103025000 +0100",
+      "programmes": 186,
+      "until": "20270104010000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz",
         "source_id": "SLO1.hr"
@@ -1550,8 +1550,8 @@
       "id": "TVSLO2.si",
       "name": "TV SLO 2",
       "status": "fresh",
-      "programmes": 94,
-      "until": "20270103020500 +0100",
+      "programmes": 84,
+      "until": "20270104005000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz",
         "source_id": "SLO2.hr"
@@ -1567,8 +1567,8 @@
       "id": "RSILa1.ch",
       "name": "RSI La1",
       "status": "fresh",
-      "programmes": 144,
-      "until": "20270103061000 +0000",
+      "programmes": 150,
+      "until": "20270104052000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "RSI.La.1.ch"
@@ -1584,8 +1584,8 @@
       "id": "RSILa2.ch",
       "name": "RSI La2",
       "status": "fresh",
-      "programmes": 93,
-      "until": "20270103063000 +0000",
+      "programmes": 85,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "RSI.LA.2.ch"
@@ -1601,8 +1601,8 @@
       "id": "SRF1.ch",
       "name": "SRF 1",
       "status": "fresh",
-      "programmes": 124,
-      "until": "20270103052500 +0000",
+      "programmes": 117,
+      "until": "20270104041500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "SRF.1.ch"
@@ -1618,8 +1618,8 @@
       "id": "RTS1.ch",
       "name": "RTS 1",
       "status": "fresh",
-      "programmes": 209,
-      "until": "20270103040800 +0000",
+      "programmes": 200,
+      "until": "20270104040700 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "RTS.1.ch"
@@ -1635,7 +1635,7 @@
       "id": "France2.fr",
       "name": "France 2",
       "status": "fresh",
-      "programmes": 131,
+      "programmes": 100,
       "until": "20270103041000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1652,7 +1652,7 @@
       "id": "France3.fr",
       "name": "France 3",
       "status": "fresh",
-      "programmes": 215,
+      "programmes": 161,
       "until": "20270102224000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1669,7 +1669,7 @@
       "id": "France3BasseNormandie.fr",
       "name": "France 3 Basse Normandie",
       "status": "fresh",
-      "programmes": 166,
+      "programmes": 111,
       "until": "20270102001000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1686,7 +1686,7 @@
       "id": "France4.fr",
       "name": "France 4",
       "status": "fresh",
-      "programmes": 249,
+      "programmes": 166,
       "until": "20270102002000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1703,7 +1703,7 @@
       "id": "France5.fr",
       "name": "France 5",
       "status": "fresh",
-      "programmes": 266,
+      "programmes": 212,
       "until": "20270103044800 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1734,7 +1734,7 @@
       "id": "France24Arabic.fr",
       "name": "France 24 Arabic",
       "status": "fresh",
-      "programmes": 265,
+      "programmes": 174,
       "until": "20270102000000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1751,7 +1751,7 @@
       "id": "France24English.fr",
       "name": "France 24 English",
       "status": "fresh",
-      "programmes": 288,
+      "programmes": 192,
       "until": "20270102000000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1768,7 +1768,7 @@
       "id": "France24Spanish.fr",
       "name": "France 24 Spanish",
       "status": "fresh",
-      "programmes": 343,
+      "programmes": 228,
       "until": "20270102000000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1785,7 +1785,7 @@
       "id": "BFMTv.fr",
       "name": "BFM Tv",
       "status": "fresh",
-      "programmes": 33,
+      "programmes": 22,
       "until": "20270102050000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1802,7 +1802,7 @@
       "id": "CNews.fr",
       "name": "CNews",
       "status": "fresh",
-      "programmes": 167,
+      "programmes": 111,
       "until": "20270102003200 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1819,7 +1819,7 @@
       "id": "TF1.fr",
       "name": "TF1",
       "status": "fresh",
-      "programmes": 77,
+      "programmes": 52,
       "until": "20270102045000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1836,7 +1836,7 @@
       "id": "M6.fr",
       "name": "M6",
       "status": "fresh",
-      "programmes": 80,
+      "programmes": 60,
       "until": "20270102222500 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1853,7 +1853,7 @@
       "id": "W9.fr",
       "name": "W9",
       "status": "fresh",
-      "programmes": 58,
+      "programmes": 41,
       "until": "20270102235000 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1870,7 +1870,7 @@
       "id": "TMC.fr",
       "name": "TMC",
       "status": "fresh",
-      "programmes": 47,
+      "programmes": 30,
       "until": "20270102044500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1887,7 +1887,7 @@
       "id": "TFX.fr",
       "name": "TFX",
       "status": "fresh",
-      "programmes": 56,
+      "programmes": 38,
       "until": "20270102000400 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1904,8 +1904,8 @@
       "id": "Canal+enclair.fr",
       "name": "Canal+ en clair",
       "status": "fresh",
-      "programmes": 98,
-      "until": "20270103051000 +0000",
+      "programmes": 65,
+      "until": "20270104040500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "Canal+.en.clair.ch"
@@ -1921,7 +1921,7 @@
       "id": "arteFR.fr",
       "name": "arte FR",
       "status": "fresh",
-      "programmes": 74,
+      "programmes": 48,
       "until": "20270101224500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -1938,8 +1938,8 @@
       "id": "TV5MondeEurope.fr",
       "name": "TV5Monde Europe",
       "status": "fresh",
-      "programmes": 218,
-      "until": "20270103042200 +0000",
+      "programmes": 210,
+      "until": "20270104042200 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "TV5.MONDE.EUROPE.ch"
@@ -1955,8 +1955,8 @@
       "id": "La1.es",
       "name": "La 1",
       "status": "fresh",
-      "programmes": 58,
-      "until": "20270103004500 +0000",
+      "programmes": 70,
+      "until": "20270103224500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "La.1.es"
@@ -1972,8 +1972,8 @@
       "id": "La1Canarias.es",
       "name": "La 1 Canarias",
       "status": "fresh",
-      "programmes": 61,
-      "until": "20270103004500 +0000",
+      "programmes": 70,
+      "until": "20270103224500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "La.1.Canarias.es"
@@ -1989,8 +1989,8 @@
       "id": "La1Catalunya.es",
       "name": "La 1 Catalunya",
       "status": "fresh",
-      "programmes": 58,
-      "until": "20270103004500 +0000",
+      "programmes": 72,
+      "until": "20270103224500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "La.1.Catalunya.es"
@@ -2006,8 +2006,8 @@
       "id": "La2.es",
       "name": "La 2",
       "status": "fresh",
-      "programmes": 91,
-      "until": "20270103005500 +0000",
+      "programmes": 88,
+      "until": "20270104000500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "La.2.es"
@@ -2023,8 +2023,8 @@
       "id": "La2Canarias.es",
       "name": "La 2 Canarias",
       "status": "fresh",
-      "programmes": 124,
-      "until": "20270102224500 +0000",
+      "programmes": 88,
+      "until": "20270104000500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "La.2.Canarias.es"
@@ -2040,8 +2040,8 @@
       "id": "La2Catalunya.es",
       "name": "La 2 Catalunya",
       "status": "fresh",
-      "programmes": 86,
-      "until": "20270103014000 +0000",
+      "programmes": 83,
+      "until": "20270104012000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "La.2.Catalunya.es"
@@ -2057,8 +2057,8 @@
       "id": "24h.es",
       "name": "24h",
       "status": "fresh",
-      "programmes": 114,
-      "until": "20270103000000 +0000",
+      "programmes": 124,
+      "until": "20270104000000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "Canal.24.horas.es"
@@ -2074,8 +2074,8 @@
       "id": "teledeporte.es",
       "name": "teledeporte",
       "status": "fresh",
-      "programmes": 63,
-      "until": "20270103010000 +0000",
+      "programmes": 117,
+      "until": "20270104001500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "Teledeporte.es"
@@ -2091,8 +2091,8 @@
       "id": "clan.es",
       "name": "clan",
       "status": "fresh",
-      "programmes": 164,
-      "until": "20270102225400 +0000",
+      "programmes": 126,
+      "until": "20270104003700 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "Clan.TVE.es"
@@ -2122,8 +2122,8 @@
       "id": "TV3.es",
       "name": "TV3",
       "status": "fresh",
-      "programmes": 73,
-      "until": "20270103001000 +0000",
+      "programmes": 70,
+      "until": "20270104012500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "TV3.es"
@@ -2139,8 +2139,8 @@
       "id": "TV3Cat.es",
       "name": "TV3 Cat",
       "status": "fresh",
-      "programmes": 73,
-      "until": "20270103001000 +0000",
+      "programmes": 69,
+      "until": "20270104012500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "TV3CAT.es"
@@ -2156,8 +2156,8 @@
       "id": "3CatInfo.es",
       "name": "3Cat Info",
       "status": "fresh",
-      "programmes": 48,
-      "until": "20270103000000 +0000",
+      "programmes": 46,
+      "until": "20270104000000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "3CatInfo.es"
@@ -2173,8 +2173,8 @@
       "id": "Esport3.es",
       "name": "Esport3",
       "status": "fresh",
-      "programmes": 91,
-      "until": "20270103020000 +0000",
+      "programmes": 86,
+      "until": "20270104011500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "Esport.3.es"
@@ -2190,8 +2190,8 @@
       "id": "CanalSurAndalucia.es",
       "name": "Canal Sur Andalucia",
       "status": "fresh",
-      "programmes": 35,
-      "until": "20270103020000 +0000",
+      "programmes": 38,
+      "until": "20270104020000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "Canal.Sur.Andalucía.es"
@@ -2221,8 +2221,8 @@
       "id": "AragonTvInternacional.es",
       "name": "Aragon Tv Internacional",
       "status": "fresh",
-      "programmes": 78,
-      "until": "20270102211500 +0000",
+      "programmes": 77,
+      "until": "20270103203000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "Aragón.TV.INT..es"
@@ -2238,8 +2238,8 @@
       "id": "etb1.es",
       "name": "etb 1",
       "status": "fresh",
-      "programmes": 94,
-      "until": "20270103000700 +0000",
+      "programmes": 105,
+      "until": "20270104000500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "ETB.1.es"
@@ -2255,8 +2255,8 @@
       "id": "etb2.es",
       "name": "etb 2",
       "status": "fresh",
-      "programmes": 105,
-      "until": "20270102225000 +0000",
+      "programmes": 84,
+      "until": "20270104004000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "source_id": "ETB.2.es"
@@ -2272,8 +2272,8 @@
       "id": "RTP1.pt",
       "name": "RTP 1",
       "status": "fresh",
-      "programmes": 68,
-      "until": "20270103000000 +0000",
+      "programmes": 72,
+      "until": "20270104022000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz",
         "source_id": "RTP.1.HD.pt"
@@ -2289,8 +2289,8 @@
       "id": "RTP2.pt",
       "name": "RTP 2",
       "status": "fresh",
-      "programmes": 175,
-      "until": "20270103011200 +0000",
+      "programmes": 172,
+      "until": "20270104014900 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz",
         "source_id": "RTP.2.HD.pt"
@@ -2306,8 +2306,8 @@
       "id": "RTPNoticias.pt",
       "name": "RTP Noticias",
       "status": "fresh",
-      "programmes": 148,
-      "until": "20270103010000 +0000",
+      "programmes": 141,
+      "until": "20270104010000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz",
         "source_id": "RTP.Notícias.HD.pt"
@@ -2323,8 +2323,8 @@
       "id": "ZDF.de",
       "name": "ZDF",
       "status": "fresh",
-      "programmes": 117,
-      "until": "20270104002000 +0000",
+      "programmes": 102,
+      "until": "20270104040000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
         "source_id": "ZDF.de"
@@ -2340,8 +2340,8 @@
       "id": "DasErste.de",
       "name": "Das Erste",
       "status": "fresh",
-      "programmes": 107,
-      "until": "20270104000500 +0000",
+      "programmes": 92,
+      "until": "20270104043000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
         "source_id": "Das.Erste.de"
@@ -2374,8 +2374,8 @@
       "id": "Prosieben.de",
       "name": "Prosieben",
       "status": "fresh",
-      "programmes": 81,
-      "until": "20270104000000 +0000",
+      "programmes": 66,
+      "until": "20270104044000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
         "source_id": "ProSieben.de"
@@ -2391,8 +2391,8 @@
       "id": "Sixx.de",
       "name": "Sixx",
       "status": "fresh",
-      "programmes": 107,
-      "until": "20270104011000 +0000",
+      "programmes": 86,
+      "until": "20270104041500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
         "source_id": "sixx.de"
@@ -2408,8 +2408,8 @@
       "id": "Sat1.de",
       "name": "Sat.1",
       "status": "fresh",
-      "programmes": 65,
-      "until": "20270104000000 +0000",
+      "programmes": 53,
+      "until": "20270104040500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
         "source_id": "SAT.1.de"
@@ -2425,8 +2425,8 @@
       "id": "arteDE.de",
       "name": "arte DE",
       "status": "fresh",
-      "programmes": 92,
-      "until": "20270104005000 +0000",
+      "programmes": 74,
+      "until": "20270104033700 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
         "source_id": "ARTE.de"
@@ -2443,7 +2443,7 @@
       "name": "Deluxe Dance",
       "status": "fresh",
       "programmes": 20,
-      "until": "20270103050000 +0000",
+      "until": "20270104050000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "Deluxe.Dance.by.Kontor.ch"
@@ -2459,8 +2459,8 @@
       "id": "ORF1.at",
       "name": "ORF 1",
       "status": "fresh",
-      "programmes": 156,
-      "until": "20270103062500 +0100",
+      "programmes": 152,
+      "until": "20270104060500 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz",
         "source_id": "ORF.1.at"
@@ -2476,8 +2476,8 @@
       "id": "ORF3.at",
       "name": "ORF 3",
       "status": "fresh",
-      "programmes": 104,
-      "until": "20270103070000 +0100",
+      "programmes": 94,
+      "until": "20270104061500 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz",
         "source_id": "ORF.3.at"
@@ -2493,8 +2493,8 @@
       "id": "ServusTv.at",
       "name": "Servus Tv",
       "status": "fresh",
-      "programmes": 115,
-      "until": "20270103084800 +0100",
+      "programmes": 113,
+      "until": "20270104091800 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz",
         "source_id": "SERVUS.TV.at"
@@ -2510,8 +2510,8 @@
       "id": "SVT1.se",
       "name": "SVT 1",
       "status": "fresh",
-      "programmes": 113,
-      "until": "20270104060000 +0000",
+      "programmes": 112,
+      "until": "20270105063000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz",
         "source_id": "[SVT1HD].SVT1.HD.se"
@@ -2527,8 +2527,8 @@
       "id": "SVT2.se",
       "name": "SVT 2",
       "status": "fresh",
-      "programmes": 62,
-      "until": "20270104112000 +0000",
+      "programmes": 68,
+      "until": "20270105134500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz",
         "source_id": "[SVT2HD].SVT2.HD.se"
@@ -2545,7 +2545,7 @@
       "name": "BBC One Yorkshire",
       "status": "fresh",
       "programmes": 94,
-      "until": "20270103000000 +0000",
+      "until": "20270104013000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
         "source_id": "BBC.One.Yorks.HD.uk"
@@ -2561,8 +2561,8 @@
       "id": "BBCTwo.uk",
       "name": "BBC Two",
       "status": "fresh",
-      "programmes": 90,
-      "until": "20270103014500 +0000",
+      "programmes": 85,
+      "until": "20270104005500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
         "source_id": "BBC.Two.HD.uk"
@@ -2578,8 +2578,8 @@
       "id": "BBCThree.uk",
       "name": "BBC Three",
       "status": "fresh",
-      "programmes": 71,
-      "until": "20270103001500 +0000",
+      "programmes": 66,
+      "until": "20270104003000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
         "source_id": "BBC.Three.HD.uk"
@@ -2596,7 +2596,7 @@
       "name": "BBC Four",
       "status": "fresh",
       "programmes": 54,
-      "until": "20270103002000 +0000",
+      "until": "20270104002000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
         "source_id": "BBC.Four.HD.uk"
@@ -2612,8 +2612,8 @@
       "id": "BBCAlba.uk",
       "name": "BBC Alba",
       "status": "fresh",
-      "programmes": 56,
-      "until": "20270103000500 +0000",
+      "programmes": 55,
+      "until": "20270104000000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
         "source_id": "BBC.ALBA.HD.uk"
@@ -2629,8 +2629,8 @@
       "id": "BBCNewsUK.uk",
       "name": "BBC News UK",
       "status": "fresh",
-      "programmes": 186,
-      "until": "20270103000000 +0000",
+      "programmes": 182,
+      "until": "20270104000000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
         "source_id": "BBC.NEWS.HD.uk"
@@ -2646,8 +2646,8 @@
       "id": "MSNBC.us",
       "name": "MSNBC",
       "status": "fresh",
-      "programmes": 78,
-      "until": "20270103060000 +0000",
+      "programmes": 71,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "MSNBC.HD.us2"
@@ -2663,8 +2663,8 @@
       "id": "FOXNews.us",
       "name": "FOX News",
       "status": "fresh",
-      "programmes": 74,
-      "until": "20270103060000 +0000",
+      "programmes": 71,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "Fox.News.Channel.HD.us2"
@@ -2680,8 +2680,8 @@
       "id": "CSPAN.us",
       "name": "C-SPAN",
       "status": "fresh",
-      "programmes": 56,
-      "until": "20270103064500 +0000",
+      "programmes": 60,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "CSPAN.us2"
@@ -2697,8 +2697,8 @@
       "id": "CSPAN2.us",
       "name": "C-SPAN2",
       "status": "fresh",
-      "programmes": 113,
-      "until": "20270103065500 +0000",
+      "programmes": 66,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "CSPAN2.us2"
@@ -2714,8 +2714,8 @@
       "id": "ESPN.us",
       "name": "ESPN",
       "status": "fresh",
-      "programmes": 67,
-      "until": "20270103060000 +0000",
+      "programmes": 66,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "ESPN.HD.us2"
@@ -2731,8 +2731,8 @@
       "id": "ESPNDeportes.us",
       "name": "ESPN Deportes",
       "status": "fresh",
-      "programmes": 80,
-      "until": "20270103060000 +0000",
+      "programmes": 76,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "ESPN.Deportes.HD.us2"
@@ -2748,8 +2748,8 @@
       "id": "ESPNNews.us",
       "name": "ESPN News",
       "status": "fresh",
-      "programmes": 91,
-      "until": "20270103060000 +0000",
+      "programmes": 96,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "ESPNEWS.HD.us2"
@@ -2765,8 +2765,8 @@
       "id": "ESPNU.us",
       "name": "ESPN U",
       "status": "fresh",
-      "programmes": 57,
-      "until": "20270103080000 +0000",
+      "programmes": 56,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "ESPNU.HD.us2"
@@ -2782,8 +2782,8 @@
       "id": "ESPN2.us",
       "name": "ESPN 2",
       "status": "fresh",
-      "programmes": 82,
-      "until": "20270103060000 +0000",
+      "programmes": 78,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "ESPN2.HD.us2"
@@ -2799,8 +2799,8 @@
       "id": "CBSSportsNetwork.us",
       "name": "CBS Sports Network",
       "status": "fresh",
-      "programmes": 75,
-      "until": "20270103060000 +0000",
+      "programmes": 74,
+      "until": "20270104070000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "CBS.Sports.Network.HD.us2"
@@ -2816,8 +2816,8 @@
       "id": "FOXSports1.us",
       "name": "FOX Sports 1",
       "status": "fresh",
-      "programmes": 64,
-      "until": "20270103070000 +0000",
+      "programmes": 63,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "FS1.Fox.Sports.1.HD.us2"
@@ -2834,7 +2834,7 @@
       "name": "FOX Sports 2",
       "status": "fresh",
       "programmes": 80,
-      "until": "20270103070000 +0000",
+      "until": "20270104063000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "FS2.Fox.Sports.2.HD.us2"
@@ -2850,8 +2850,8 @@
       "id": "NFLNetwork.us",
       "name": "NFL Network",
       "status": "fresh",
-      "programmes": 66,
-      "until": "20270103080000 +0000",
+      "programmes": 64,
+      "until": "20270104063000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "NFL.Network.HD.us2"
@@ -2867,8 +2867,8 @@
       "id": "TennisChannel.us",
       "name": "Tennis Channel",
       "status": "fresh",
-      "programmes": 32,
-      "until": "20270103110000 +0000",
+      "programmes": 28,
+      "until": "20270104110000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "Tennis.Channel.HD.us2"
@@ -2884,8 +2884,8 @@
       "id": "ABCKABCLosAngeles.us",
       "name": "ABC KABC Los Angeles",
       "status": "fresh",
-      "programmes": 96,
-      "until": "20270103060000 +0000",
+      "programmes": 98,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz",
         "source_id": "KABC-DT.us_locals1"
@@ -2901,8 +2901,8 @@
       "id": "CBSKCBSLosAngeles.us",
       "name": "CBS KCBS Los Angeles",
       "status": "fresh",
-      "programmes": 125,
-      "until": "20270103060000 +0000",
+      "programmes": 117,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz",
         "source_id": "KCBS-DT.us_locals1"
@@ -2918,8 +2918,8 @@
       "id": "NBCKNBCLosAngeles.us",
       "name": "NBC KNBC Los Angeles",
       "status": "fresh",
-      "programmes": 111,
-      "until": "20270103060000 +0000",
+      "programmes": 109,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz",
         "source_id": "KNBC-DT.us_locals1"
@@ -2935,8 +2935,8 @@
       "id": "MTV.us",
       "name": "MTV",
       "status": "fresh",
-      "programmes": 109,
-      "until": "20270103060000 +0000",
+      "programmes": 135,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "MTV.-.Music.Television.HD.us2"
@@ -2952,8 +2952,8 @@
       "id": "MTV2.us",
       "name": "MTV 2",
       "status": "fresh",
-      "programmes": 131,
-      "until": "20270103060000 +0000",
+      "programmes": 135,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "MTV2:.Music.Television.HD.us2"
@@ -2969,8 +2969,8 @@
       "id": "VH1.us",
       "name": "VH1",
       "status": "fresh",
-      "programmes": 147,
-      "until": "20270103060000 +0000",
+      "programmes": 132,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "VH1.HD.us2"
@@ -2986,8 +2986,8 @@
       "id": "FOXKTTVLosAngeles.us",
       "name": "FOX KTTV Los Angeles",
       "status": "fresh",
-      "programmes": 123,
-      "until": "20270103060000 +0000",
+      "programmes": 120,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz",
         "source_id": "KTTV-DT.us_locals1"
@@ -3004,7 +3004,7 @@
       "name": "HBO",
       "status": "fresh",
       "programmes": 73,
-      "until": "20270103061100 +0000",
+      "until": "20270104062500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "HBO.East.us2"
@@ -3020,8 +3020,8 @@
       "id": "Freeform.us",
       "name": "Freeform",
       "status": "fresh",
-      "programmes": 99,
-      "until": "20270103070000 +0000",
+      "programmes": 94,
+      "until": "20270104070000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "Freeform.HD.us2"
@@ -3037,8 +3037,8 @@
       "id": "FX.us",
       "name": "FX",
       "status": "fresh",
-      "programmes": 60,
-      "until": "20270103081500 +0000",
+      "programmes": 63,
+      "until": "20270104062500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "FX.HD.us2"
@@ -3055,7 +3055,7 @@
       "name": "FXX",
       "status": "fresh",
       "programmes": 192,
-      "until": "20270103060000 +0000",
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "FXX.HD.us2"
@@ -3071,8 +3071,8 @@
       "id": "SYFY.us",
       "name": "SYFY",
       "status": "fresh",
-      "programmes": 125,
-      "until": "20270103073000 +0000",
+      "programmes": 129,
+      "until": "20270104070000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "Syfy.HD.us2"
@@ -3088,8 +3088,8 @@
       "id": "USANetwork.us",
       "name": "USA Network",
       "status": "fresh",
-      "programmes": 89,
-      "until": "20270103060000 +0000",
+      "programmes": 88,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "USA.Network.HD.us2"
@@ -3105,8 +3105,8 @@
       "id": "BBCAmerica.us",
       "name": "BBC America",
       "status": "fresh",
-      "programmes": 69,
-      "until": "20270103060000 +0000",
+      "programmes": 68,
+      "until": "20270104064400 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "BBC.America.HD.us2"
@@ -3122,8 +3122,8 @@
       "id": "TruTVEast.us",
       "name": "TruTV East",
       "status": "fresh",
-      "programmes": 126,
-      "until": "20270103070000 +0000",
+      "programmes": 114,
+      "until": "20270104070000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "truTV.HD.us2"
@@ -3139,8 +3139,8 @@
       "id": "TruTVWest.us",
       "name": "TruTV West",
       "status": "fresh",
-      "programmes": 131,
-      "until": "20270103064500 +0000",
+      "programmes": 119,
+      "until": "20270104071500 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "truTV.HD.(Pacific).us2"
@@ -3156,8 +3156,8 @@
       "id": "E!.us",
       "name": "E!",
       "status": "fresh",
-      "programmes": 133,
-      "until": "20270103063000 +0000",
+      "programmes": 115,
+      "until": "20270104060000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
         "source_id": "E!.Entertainment.Television.HD.us2"
@@ -3190,8 +3190,8 @@
       "id": "HRT1.hr",
       "name": "HRT 1",
       "status": "fresh",
-      "programmes": 108,
-      "until": "20270102044500 +0100",
+      "programmes": 139,
+      "until": "20270104055300 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz",
         "source_id": "HTV1.HD.hr"
@@ -3207,8 +3207,8 @@
       "id": "HRT2.hr",
       "name": "HRT 2",
       "status": "fresh",
-      "programmes": 75,
-      "until": "20270102054500 +0100",
+      "programmes": 91,
+      "until": "20270104052700 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz",
         "source_id": "HTV2.HD.hr"
@@ -3224,8 +3224,8 @@
       "id": "HRT3.hr",
       "name": "HRT 3",
       "status": "fresh",
-      "programmes": 195,
-      "until": "20270102055800 +0100",
+      "programmes": 276,
+      "until": "20270104053700 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz",
         "source_id": "HTV3.HD.hr"
@@ -3241,8 +3241,8 @@
       "id": "HRT4.hr",
       "name": "HRT 4",
       "status": "fresh",
-      "programmes": 445,
-      "until": "20270102055700 +0100",
+      "programmes": 582,
+      "until": "20270104055700 +0100",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz",
         "source_id": "HTV4.HD.hr"
@@ -3394,8 +3394,8 @@
       "id": "TRT1.tr",
       "name": "TRT 1",
       "status": "fresh",
-      "programmes": 44,
-      "until": "20270103005500 +0300",
+      "programmes": 42,
+      "until": "20270104013000 +0300",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
         "source_id": "TRT.1.HD.tr"
@@ -3411,8 +3411,8 @@
       "id": "TRTTurk.tr",
       "name": "TRT Turk",
       "status": "fresh",
-      "programmes": 104,
-      "until": "20270103000000 +0300",
+      "programmes": 103,
+      "until": "20270104003000 +0300",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
         "source_id": "TRT.TÜRK.tr"
@@ -3428,8 +3428,8 @@
       "id": "TV8.tr",
       "name": "TV8",
       "status": "fresh",
-      "programmes": 32,
-      "until": "20270103001500 +0300",
+      "programmes": 30,
+      "until": "20270104001500 +0300",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
         "source_id": "TV8.HD.tr"
@@ -3445,8 +3445,8 @@
       "id": "TRTSpor.tr",
       "name": "TRT Spor",
       "status": "fresh",
-      "programmes": 82,
-      "until": "20270103010000 +0300",
+      "programmes": 79,
+      "until": "20270104010000 +0300",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
         "source_id": "TRT.SPOR.HD.tr"
@@ -3462,8 +3462,8 @@
       "id": "NHKWorldJapan.jp",
       "name": "NHK World Japan",
       "status": "fresh",
-      "programmes": 368,
-      "until": "20270103041000 +0000",
+      "programmes": 351,
+      "until": "20270104043000 +0000",
       "source_used": {
         "source_url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
         "source_id": "NHK.World.Japan.ch"
