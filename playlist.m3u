@@ -382,6 +382,9 @@ https://live03-col.msf.cdn.mediaset.net/live/ch-kq/kq-clr.isml/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=970c63f530b04c4391a0375b5554aee2:395c18dc71842768e93da4a27ef1b79b
 #KODIPROP:inputstream.adaptive.license_key=2772376ddfe430959fa86911954594e5:843c8c51f1b720ba5527f438fbadf081
 https://wp4-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09722/stb-dash-fhd-avc/SV09722.mpd
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",Comedy Central
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+http://team-tv.co:81/comedy/index.m3u8
 #EXTINF:-1 tvg-id="RealTime.it" tvg-logo="https://i.postimg.cc/NFCshzPg/Real-Time.png",Real Time (m3u8 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
@@ -457,6 +460,12 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 #KODIPROP:inputstream.adaptive.license_key=36460e92425142c6a6475bf26f64d5a6:75de59e293344edd37ae6c751b4510e7
 #KODIPROP:inputstream.adaptive.license_key=8ae33e0dae5f3acc829fe836c00f742c:012f880eac652b563637b4c96989fd84
 https://wp7-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09723/stb-dash-fhd-avc/SV09723.mpd
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/uZr0cXB.png",Caccia e Pesca
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+http://102.129.186.182:81/cacciapesca/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/nW5dJBl.png",Pesca e Caccia
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+http://102.129.186.182:81/pescacaccia/index.m3u8
 #EXTINF:-1 tvg-id="Cielo.it" tvg-logo="https://i.ibb.co/VSY1s1M/cielo.png",Cielo
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11219/cieloweb/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556&CMCD=cid%3D1%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22d08319ef-c1cf-4c62-aeaa-114fe98a7af0%22%2Csu
@@ -575,6 +584,9 @@ https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3Ncnmx0w/Inter-24-7.png",Inter 24/7
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT3100001FT
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/gAMQfUw.png",Milan TV
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+http://team-tv.co:81/milan/index.m3u8
 #EXTINF:-1 tvg-id="Supertennis.it" tvg-logo="https://i.ibb.co/x6gWSQR/Supertennis.png",Supertennis
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
@@ -701,6 +713,9 @@ https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_h
 #EXTINF:-1 tvg-id="Super!.it" tvg-logo="https://i.postimg.cc/vZsMLBp0/Super.png",Super! (m3u8 2)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/6p3eFgf.png",Nick Jr.
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
+http://102.129.186.182:81/nick/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Jackmick99/JackTV-logos/main/Rai-Play.png",Rai Generic
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://raigeneric1-live.akamaized.net/hls/live/619171/raigeneric1/raigeneric1/playlist.m3u8
