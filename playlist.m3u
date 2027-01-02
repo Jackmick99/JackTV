@@ -584,9 +584,6 @@ https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/3Ncnmx0w/Inter-24-7.png",Inter 24/7
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://jmp2.uk/stvp-IT3100001FT
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/gAMQfUw.png",Milan TV
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
-http://team-tv.co:81/milan/index.m3u8
 #EXTINF:-1 tvg-id="Supertennis.it" tvg-logo="https://i.ibb.co/x6gWSQR/Supertennis.png",Supertennis
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 14)
 https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
